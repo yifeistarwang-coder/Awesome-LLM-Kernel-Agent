@@ -1,0 +1,770 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="520" height="8367" viewBox="0 0 520 8367" role="img" lang="en" aria-labelledby="title">
+<title id="title">LLM Kernel Agent Category Map</title>
+<rect width="520" height="8367" fill="white"/>
+<g font-family="Arial, Helvetica, PingFang SC, Microsoft YaHei, sans-serif">
+<g aria-label="Model / Post-training">
+<rect x="0" y="0" width="520" height="52" fill="#f3f6fa"/><path d="M0 0H520" stroke="#ccd6e2" stroke-width="1.5"/>
+<g><rect x="16" y="64" width="239" height="91" rx="7" fill="#ffffff" stroke="#d7e0eb" stroke-width="1.4"/>
+<text x="29" y="91" font-size="18" fill="#244d7e" font-weight="650">AscendCraft</text>
+<text x="29" y="117" font-size="17" fill="#455568" font-weight="400">DSL-guided</text>
+<text x="29" y="138" font-size="17" fill="#455568" font-weight="400">transcompilation</text>
+</g>
+<g><rect x="265" y="64" width="239" height="91" rx="7" fill="#ffffff" stroke="#d7e0eb" stroke-width="1.4"/>
+<text x="278" y="91" font-size="18" fill="#244d7e" font-weight="650">AscendKernelGen</text>
+<text x="278" y="117" font-size="17" fill="#455568" font-weight="400">NPU adaptation</text>
+</g>
+<g><rect x="16" y="165" width="239" height="91" rx="7" fill="#ffffff" stroke="#d7e0eb" stroke-width="1.4"/>
+<text x="29" y="192" font-size="18" fill="#244d7e" font-weight="650">AscendLLM</text>
+<text x="29" y="218" font-size="17" fill="#455568" font-weight="400">Ascend kernel</text>
+<text x="29" y="239" font-size="17" fill="#455568" font-weight="400">post-training</text>
+</g>
+<g><rect x="265" y="165" width="239" height="91" rx="7" fill="#ffffff" stroke="#d7e0eb" stroke-width="1.4"/>
+<text x="278" y="192" font-size="18" fill="#244d7e" font-weight="650">AsmEvo</text>
+<text x="278" y="218" font-size="17" fill="#455568" font-weight="400">Verified assembly-level</text>
+<text x="278" y="239" font-size="17" fill="#455568" font-weight="400">optimization</text>
+</g>
+<g><rect x="16" y="266" width="239" height="91" rx="7" fill="#ffffff" stroke="#d7e0eb" stroke-width="1.4"/>
+<text x="29" y="293" font-size="18" fill="#244d7e" font-weight="650">AutoTriton</text>
+<text x="29" y="319" font-size="17" fill="#455568" font-weight="400">SFT + RL / Triton</text>
+</g>
+<g><rect x="265" y="266" width="239" height="91" rx="7" fill="#ffffff" stroke="#d7e0eb" stroke-width="1.4"/>
+<text x="278" y="293" font-size="18" fill="#244d7e" font-weight="650">CAKE</text>
+<text x="278" y="319" font-size="17" fill="#455568" font-weight="400">Compiler-agent</text>
+<text x="278" y="340" font-size="17" fill="#455568" font-weight="400">co-design</text>
+</g>
+<g><rect x="16" y="367" width="239" height="70" rx="7" fill="#ffffff" stroke="#d7e0eb" stroke-width="1.4"/>
+<text x="29" y="394" font-size="18" fill="#244d7e" font-weight="650">ConCuR</text>
+<text x="29" y="420" font-size="17" fill="#455568" font-weight="400">Concise fine-tuning</text>
+</g>
+<g><rect x="265" y="367" width="239" height="70" rx="7" fill="#ffffff" stroke="#d7e0eb" stroke-width="1.4"/>
+<text x="278" y="394" font-size="18" fill="#244d7e" font-weight="650">CUDA Agent</text>
+<text x="278" y="420" font-size="17" fill="#455568" font-weight="400">Large-scale agentic RL</text>
+</g>
+<g><rect x="16" y="447" width="239" height="91" rx="7" fill="#ffffff" stroke="#d7e0eb" stroke-width="1.4"/>
+<text x="29" y="474" font-size="18" fill="#244d7e" font-weight="650">CUDA-Harness</text>
+<text x="29" y="500" font-size="17" fill="#455568" font-weight="400">Verified Text2CUDA</text>
+<text x="29" y="521" font-size="17" fill="#455568" font-weight="400">generation and evolution</text>
+</g>
+<g><rect x="265" y="447" width="239" height="91" rx="7" fill="#ffffff" stroke="#d7e0eb" stroke-width="1.4"/>
+<text x="278" y="474" font-size="18" fill="#244d7e" font-weight="650">CUDA-L1</text>
+<text x="278" y="500" font-size="17" fill="#455568" font-weight="400">Contrastive RL</text>
+</g>
+<g><rect x="16" y="548" width="239" height="70" rx="7" fill="#ffffff" stroke="#d7e0eb" stroke-width="1.4"/>
+<text x="29" y="575" font-size="18" fill="#244d7e" font-weight="650">CUDA-L2</text>
+<text x="29" y="601" font-size="17" fill="#455568" font-weight="400">RL for HGEMM</text>
+</g>
+<g><rect x="265" y="548" width="239" height="70" rx="7" fill="#ffffff" stroke="#d7e0eb" stroke-width="1.4"/>
+<text x="278" y="575" font-size="18" fill="#244d7e" font-weight="650">CudaLLM</text>
+<text x="278" y="601" font-size="17" fill="#455568" font-weight="400">CUDA fine-tuning</text>
+</g>
+<g><rect x="16" y="628" width="239" height="91" rx="7" fill="#ffffff" stroke="#d7e0eb" stroke-width="1.4"/>
+<text x="29" y="655" font-size="18" fill="#244d7e" font-weight="650">CuTeGen</text>
+<text x="29" y="681" font-size="17" fill="#455568" font-weight="400">CuTe</text>
+<text x="29" y="702" font-size="17" fill="#455568" font-weight="400">generate-test-refine</text>
+</g>
+<g><rect x="265" y="628" width="239" height="91" rx="7" fill="#ffffff" stroke="#d7e0eb" stroke-width="1.4"/>
+<text x="278" y="655" font-size="18" fill="#244d7e" font-weight="650">Dr. Kernel</text>
+<text x="278" y="681" font-size="17" fill="#455568" font-weight="400">Triton RL</text>
+</g>
+<g><rect x="16" y="729" width="239" height="70" rx="7" fill="#ffffff" stroke="#d7e0eb" stroke-width="1.4"/>
+<text x="29" y="756" font-size="18" fill="#244d7e" font-weight="650">DRTriton</text>
+<text x="29" y="782" font-size="17" fill="#455568" font-weight="400">Synthetic-data RL</text>
+</g>
+<g><rect x="265" y="729" width="239" height="70" rx="7" fill="#ffffff" stroke="#d7e0eb" stroke-width="1.4"/>
+<text x="278" y="756" font-size="18" fill="#244d7e" font-weight="650">InCoder-32B</text>
+<text x="278" y="782" font-size="17" fill="#455568" font-weight="400">Industrial code LLM</text>
+</g>
+<g><rect x="16" y="809" width="239" height="70" rx="7" fill="#ffffff" stroke="#d7e0eb" stroke-width="1.4"/>
+<text x="29" y="836" font-size="18" fill="#244d7e" font-weight="650">KernelLLM</text>
+<text x="29" y="862" font-size="17" fill="#455568" font-weight="400">Kernel-specialized LLM</text>
+</g>
+<g><rect x="265" y="809" width="239" height="70" rx="7" fill="#ffffff" stroke="#d7e0eb" stroke-width="1.4"/>
+<text x="278" y="836" font-size="18" fill="#244d7e" font-weight="650">Kevin</text>
+<text x="278" y="862" font-size="17" fill="#455568" font-weight="400">Multi-turn RL</text>
+</g>
+<g><rect x="16" y="889" width="239" height="91" rx="7" fill="#ffffff" stroke="#d7e0eb" stroke-width="1.4"/>
+<text x="29" y="916" font-size="18" fill="#244d7e" font-weight="650">MaxCode</text>
+<text x="29" y="942" font-size="17" fill="#455568" font-weight="400">Max-reward RL</text>
+</g>
+<g><rect x="265" y="889" width="239" height="91" rx="7" fill="#ffffff" stroke="#d7e0eb" stroke-width="1.4"/>
+<text x="278" y="916" font-size="18" fill="#244d7e" font-weight="650">MaxKernel</text>
+<text x="278" y="942" font-size="17" fill="#455568" font-weight="400">Multi-agent TPU kernel</text>
+<text x="278" y="963" font-size="17" fill="#455568" font-weight="400">generation</text>
+</g>
+<g><rect x="16" y="990" width="239" height="91" rx="7" fill="#ffffff" stroke="#d7e0eb" stroke-width="1.4"/>
+<text x="29" y="1017" font-size="18" fill="#244d7e" font-weight="650">MusaCoder</text>
+<text x="29" y="1043" font-size="17" fill="#455568" font-weight="400">Full-stack CUDA/MUSA</text>
+<text x="29" y="1064" font-size="17" fill="#455568" font-weight="400">RL</text>
+</g>
+<g><rect x="265" y="990" width="239" height="91" rx="7" fill="#ffffff" stroke="#d7e0eb" stroke-width="1.4"/>
+<text x="278" y="1017" font-size="18" fill="#244d7e" font-weight="650">QiMeng-Kernel</text>
+<text x="278" y="1043" font-size="17" fill="#455568" font-weight="400">Hierarchical kernel model</text>
+</g>
+<g><rect x="16" y="1091" width="239" height="70" rx="7" fill="#ffffff" stroke="#d7e0eb" stroke-width="1.4"/>
+<text x="29" y="1118" font-size="18" fill="#244d7e" font-weight="650">Sparse CUDA</text>
+<text x="29" y="1144" font-size="17" fill="#455568" font-weight="400">Sparse + RL</text>
+</g>
+<g><rect x="265" y="1091" width="239" height="70" rx="7" fill="#ffffff" stroke="#d7e0eb" stroke-width="1.4"/>
+<text x="278" y="1118" font-size="18" fill="#244d7e" font-weight="650">Transfer CUDA</text>
+<text x="278" y="1144" font-size="17" fill="#455568" font-weight="400">RAG transfer</text>
+</g>
+<g><rect x="16" y="1171" width="239" height="70" rx="7" fill="#ffffff" stroke="#d7e0eb" stroke-width="1.4"/>
+<text x="29" y="1198" font-size="18" fill="#244d7e" font-weight="650">TritonRL</text>
+<text x="29" y="1224" font-size="17" fill="#455568" font-weight="400">RL for Triton</text>
+</g>
+<path d="M2 9l14-7 14 7-14 7z M2 16l14 7 14-7 M2 23l14 7 14-7" transform="translate(18 13) scale(.8)" fill="none" stroke="#486887" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="56" y="34" font-size="21" fill="#1b314b" font-weight="650">Model / Post-training</text>
+</g>
+<g aria-label="Agentic Workflow">
+<rect x="0" y="1257" width="520" height="52" fill="#f3f6fa"/><path d="M0 1257H520" stroke="#ccd6e2" stroke-width="1.5"/>
+<g><rect x="16" y="1321" width="239" height="70" rx="7" fill="#ffffff" stroke="#d7e0eb" stroke-width="1.4"/>
+<text x="29" y="1348" font-size="18" fill="#244d7e" font-weight="650">AccelOpt</text>
+<text x="29" y="1374" font-size="17" fill="#455568" font-weight="400">Self-improving agent</text>
+</g>
+<g><rect x="265" y="1321" width="239" height="70" rx="7" fill="#ffffff" stroke="#d7e0eb" stroke-width="1.4"/>
+<text x="278" y="1348" font-size="18" fill="#244d7e" font-weight="650">AdaExplore</text>
+<text x="278" y="1374" font-size="17" fill="#455568" font-weight="400">Failure-driven search</text>
+</g>
+<g><rect x="16" y="1401" width="239" height="91" rx="7" fill="#ffffff" stroke="#d7e0eb" stroke-width="1.4"/>
+<text x="29" y="1428" font-size="18" fill="#244d7e" font-weight="650">AI as a Compiler</text>
+<text x="29" y="1454" font-size="17" fill="#455568" font-weight="400">Agentic Triton-to-PTX</text>
+<text x="29" y="1475" font-size="17" fill="#455568" font-weight="400">lowering</text>
+</g>
+<g><rect x="265" y="1401" width="239" height="91" rx="7" fill="#ffffff" stroke="#d7e0eb" stroke-width="1.4"/>
+<text x="278" y="1428" font-size="18" fill="#244d7e" font-weight="650">AI CUDA Engineer</text>
+<text x="278" y="1454" font-size="17" fill="#455568" font-weight="400">Iterative discovery</text>
+</g>
+<g><rect x="16" y="1502" width="239" height="91" rx="7" fill="#ffffff" stroke="#d7e0eb" stroke-width="1.4"/>
+<text x="29" y="1529" font-size="18" fill="#244d7e" font-weight="650">ARTISAN</text>
+<text x="29" y="1555" font-size="17" fill="#455568" font-weight="400">Transfer from expert</text>
+<text x="29" y="1576" font-size="17" fill="#455568" font-weight="400">kernels</text>
+</g>
+<g><rect x="265" y="1502" width="239" height="91" rx="7" fill="#ffffff" stroke="#d7e0eb" stroke-width="1.4"/>
+<text x="278" y="1529" font-size="18" fill="#244d7e" font-weight="650">Ask, Don&#x27;t Equip</text>
+<text x="278" y="1555" font-size="17" fill="#455568" font-weight="400">Question-driven kernel</text>
+<text x="278" y="1576" font-size="17" fill="#455568" font-weight="400">optimization</text>
+</g>
+<g><rect x="16" y="1603" width="239" height="91" rx="7" fill="#ffffff" stroke="#d7e0eb" stroke-width="1.4"/>
+<text x="29" y="1630" font-size="18" fill="#244d7e" font-weight="650">Astra</text>
+<text x="29" y="1656" font-size="17" fill="#455568" font-weight="400">Multi-agent workflow</text>
+</g>
+<g><rect x="265" y="1603" width="239" height="91" rx="7" fill="#ffffff" stroke="#d7e0eb" stroke-width="1.4"/>
+<text x="278" y="1630" font-size="18" fill="#244d7e" font-weight="650">Atrex-Kernel-Agent</text>
+<text x="278" y="1656" font-size="17" fill="#455568" font-weight="400">Production trace-driven</text>
+<text x="278" y="1677" font-size="17" fill="#455568" font-weight="400">optimization</text>
+</g>
+<g><rect x="16" y="1704" width="239" height="91" rx="7" fill="#ffffff" stroke="#d7e0eb" stroke-width="1.4"/>
+<text x="29" y="1731" font-size="18" fill="#244d7e" font-weight="650">AutoKernel</text>
+<text x="29" y="1757" font-size="17" fill="#455568" font-weight="400">Iterative agent-driven</text>
+<text x="29" y="1778" font-size="17" fill="#455568" font-weight="400">search</text>
+</g>
+<g><rect x="265" y="1704" width="239" height="91" rx="7" fill="#ffffff" stroke="#d7e0eb" stroke-width="1.4"/>
+<text x="278" y="1731" font-size="18" fill="#244d7e" font-weight="650">AutoMegaKernel</text>
+<text x="278" y="1757" font-size="17" fill="#455568" font-weight="400">Megakernel agent</text>
+<text x="278" y="1778" font-size="17" fill="#455568" font-weight="400">harness</text>
+</g>
+<g><rect x="16" y="1805" width="239" height="91" rx="7" fill="#ffffff" stroke="#d7e0eb" stroke-width="1.4"/>
+<text x="29" y="1832" font-size="18" fill="#244d7e" font-weight="650">Ave</text>
+<text x="29" y="1858" font-size="17" fill="#455568" font-weight="400">Data-flow invariants</text>
+</g>
+<g><rect x="265" y="1805" width="239" height="91" rx="7" fill="#ffffff" stroke="#d7e0eb" stroke-width="1.4"/>
+<text x="278" y="1832" font-size="18" fill="#244d7e" font-weight="650">CompoundingKernel</text>
+<text x="278" y="1858" font-size="17" fill="#455568" font-weight="400">Self-improving kernel</text>
+<text x="278" y="1879" font-size="17" fill="#455568" font-weight="400">search</text>
+</g>
+<g><rect x="16" y="1906" width="239" height="91" rx="7" fill="#ffffff" stroke="#d7e0eb" stroke-width="1.4"/>
+<text x="29" y="1933" font-size="18" fill="#244d7e" font-weight="650">Contour</text>
+<text x="29" y="1959" font-size="17" fill="#455568" font-weight="400">Extensible mapping</text>
+<text x="29" y="1980" font-size="17" fill="#455568" font-weight="400">surfaces</text>
+</g>
+<g><rect x="265" y="1906" width="239" height="91" rx="7" fill="#ffffff" stroke="#d7e0eb" stroke-width="1.4"/>
+<text x="278" y="1933" font-size="18" fill="#244d7e" font-weight="650">Correct but Unsafe</text>
+<text x="278" y="1959" font-size="17" fill="#455568" font-weight="400">CUDA safety audit</text>
+</g>
+<g><rect x="16" y="2007" width="239" height="91" rx="7" fill="#ffffff" stroke="#d7e0eb" stroke-width="1.4"/>
+<text x="29" y="2034" font-size="18" fill="#244d7e" font-weight="650">CUCo</text>
+<text x="29" y="2060" font-size="17" fill="#455568" font-weight="400">Compute-comm</text>
+<text x="29" y="2081" font-size="17" fill="#455568" font-weight="400">co-design</text>
+</g>
+<g><rect x="265" y="2007" width="239" height="91" rx="7" fill="#ffffff" stroke="#d7e0eb" stroke-width="1.4"/>
+<text x="278" y="2034" font-size="18" fill="#244d7e" font-weight="650">CUDA-LLM</text>
+<text x="278" y="2060" font-size="17" fill="#455568" font-weight="400">Prompt + execution</text>
+<text x="278" y="2081" font-size="17" fill="#455568" font-weight="400">feedback</text>
+</g>
+<g><rect x="16" y="2108" width="239" height="91" rx="7" fill="#ffffff" stroke="#d7e0eb" stroke-width="1.4"/>
+<text x="29" y="2135" font-size="18" fill="#244d7e" font-weight="650">CudaForge</text>
+<text x="29" y="2161" font-size="17" fill="#455568" font-weight="400">Hardware feedback</text>
+</g>
+<g><rect x="265" y="2108" width="239" height="91" rx="7" fill="#ffffff" stroke="#d7e0eb" stroke-width="1.4"/>
+<text x="278" y="2135" font-size="18" fill="#244d7e" font-weight="650">cuPilot</text>
+<text x="278" y="2161" font-size="17" fill="#455568" font-weight="400">Strategy-coordinated</text>
+<text x="278" y="2182" font-size="17" fill="#455568" font-weight="400">evolution</text>
+</g>
+<g><rect x="16" y="2209" width="239" height="91" rx="7" fill="#ffffff" stroke="#d7e0eb" stroke-width="1.4"/>
+<text x="29" y="2236" font-size="18" fill="#244d7e" font-weight="650">CuVerFlo</text>
+<text x="29" y="2262" font-size="17" fill="#455568" font-weight="400">Verus proofs for Rust</text>
+<text x="29" y="2283" font-size="17" fill="#455568" font-weight="400">CUDA</text>
+</g>
+<g><rect x="265" y="2209" width="239" height="91" rx="7" fill="#ffffff" stroke="#d7e0eb" stroke-width="1.4"/>
+<text x="278" y="2236" font-size="18" fill="#244d7e" font-weight="650">daVinci-kernel</text>
+<text x="278" y="2262" font-size="17" fill="#455568" font-weight="400">Co-evolving skill library</text>
+</g>
+<g><rect x="16" y="2310" width="239" height="91" rx="7" fill="#ffffff" stroke="#d7e0eb" stroke-width="1.4"/>
+<text x="29" y="2337" font-size="18" fill="#244d7e" font-weight="650">DuoDiscover</text>
+<text x="29" y="2363" font-size="17" fill="#455568" font-weight="400">Proxy-guided</text>
+<text x="29" y="2384" font-size="17" fill="#455568" font-weight="400">autonomous discovery</text>
+</g>
+<g><rect x="265" y="2310" width="239" height="91" rx="7" fill="#ffffff" stroke="#d7e0eb" stroke-width="1.4"/>
+<text x="278" y="2337" font-size="18" fill="#244d7e" font-weight="650">EngineTailor</text>
+<text x="278" y="2363" font-size="17" fill="#455568" font-weight="400">Target-scoped inference</text>
+<text x="278" y="2384" font-size="17" fill="#455568" font-weight="400">engine evolution</text>
+</g>
+<g><rect x="16" y="2411" width="239" height="91" rx="7" fill="#ffffff" stroke="#d7e0eb" stroke-width="1.4"/>
+<text x="29" y="2438" font-size="18" fill="#244d7e" font-weight="650">EvoEngineer</text>
+<text x="29" y="2464" font-size="17" fill="#455568" font-weight="400">Code evolution</text>
+</g>
+<g><rect x="265" y="2411" width="239" height="91" rx="7" fill="#ffffff" stroke="#d7e0eb" stroke-width="1.4"/>
+<text x="278" y="2438" font-size="18" fill="#244d7e" font-weight="650">Evolving Agent Teams</text>
+<text x="278" y="2464" font-size="17" fill="#455568" font-weight="400">Supervisor-driven team</text>
+<text x="278" y="2485" font-size="17" fill="#455568" font-weight="400">evolution</text>
+</g>
+<g><rect x="16" y="2512" width="239" height="112" rx="7" fill="#ffffff" stroke="#d7e0eb" stroke-width="1.4"/>
+<text x="29" y="2539" font-size="18" fill="#244d7e" font-weight="650">FACT</text>
+<text x="29" y="2565" font-size="17" fill="#455568" font-weight="400">3-stage agentic</text>
+</g>
+<g><rect x="265" y="2512" width="239" height="112" rx="7" fill="#ffffff" stroke="#d7e0eb" stroke-width="1.4"/>
+<text x="278" y="2539" font-size="18" fill="#244d7e" font-weight="650">FlashVector</text>
+<text x="278" y="2565" font-size="17" fill="#455568" font-weight="400">Hierarchical</text>
+<text x="278" y="2586" font-size="17" fill="#455568" font-weight="400">serving-stack</text>
+<text x="278" y="2607" font-size="17" fill="#455568" font-weight="400">optimization</text>
+</g>
+<g><rect x="16" y="2634" width="239" height="91" rx="7" fill="#ffffff" stroke="#d7e0eb" stroke-width="1.4"/>
+<text x="29" y="2661" font-size="18" fill="#244d7e" font-weight="650">FleetRSI</text>
+<text x="29" y="2687" font-size="17" fill="#455568" font-weight="400">Disaggregated RSI</text>
+<text x="29" y="2708" font-size="17" fill="#455568" font-weight="400">scaling</text>
+</g>
+<g><rect x="265" y="2634" width="239" height="91" rx="7" fill="#ffffff" stroke="#d7e0eb" stroke-width="1.4"/>
+<text x="278" y="2661" font-size="18" fill="#244d7e" font-weight="650">ForgeMegakernel</text>
+<text x="278" y="2687" font-size="17" fill="#455568" font-weight="400">Verified decode</text>
+<text x="278" y="2708" font-size="17" fill="#455568" font-weight="400">megakernel generation</text>
+</g>
+<g><rect x="16" y="2735" width="239" height="70" rx="7" fill="#ffffff" stroke="#d7e0eb" stroke-width="1.4"/>
+<text x="29" y="2762" font-size="18" fill="#244d7e" font-weight="650">GEAK</text>
+<text x="29" y="2788" font-size="17" fill="#455568" font-weight="400">Triton agent + bench</text>
+</g>
+<g><rect x="265" y="2735" width="239" height="70" rx="7" fill="#ffffff" stroke="#d7e0eb" stroke-width="1.4"/>
+<text x="278" y="2762" font-size="18" fill="#244d7e" font-weight="650">GPU Kernel Scientist</text>
+<text x="278" y="2788" font-size="17" fill="#455568" font-weight="400">Iterative optimization</text>
+</g>
+<g><rect x="16" y="2815" width="239" height="91" rx="7" fill="#ffffff" stroke="#d7e0eb" stroke-width="1.4"/>
+<text x="29" y="2842" font-size="18" fill="#244d7e" font-weight="650">Harness Engineering</text>
+<text x="29" y="2868" font-size="17" fill="#455568" font-weight="400">Evidence-backed</text>
+<text x="29" y="2889" font-size="17" fill="#455568" font-weight="400">harness and controller</text>
+</g>
+<g><rect x="265" y="2815" width="239" height="91" rx="7" fill="#ffffff" stroke="#d7e0eb" stroke-width="1.4"/>
+<text x="278" y="2842" font-size="18" fill="#244d7e" font-weight="650">JustGoal</text>
+<text x="278" y="2868" font-size="17" fill="#455568" font-weight="400">Goal-only kernel</text>
+<text x="278" y="2889" font-size="17" fill="#455568" font-weight="400">optimization baseline</text>
+</g>
+<g><rect x="16" y="2916" width="239" height="70" rx="7" fill="#ffffff" stroke="#d7e0eb" stroke-width="1.4"/>
+<text x="29" y="2943" font-size="18" fill="#244d7e" font-weight="650">K-Search</text>
+<text x="29" y="2969" font-size="17" fill="#455568" font-weight="400">Co-evolving world model</text>
+</g>
+<g><rect x="265" y="2916" width="239" height="70" rx="7" fill="#ffffff" stroke="#d7e0eb" stroke-width="1.4"/>
+<text x="278" y="2943" font-size="18" fill="#244d7e" font-weight="650">KEET</text>
+<text x="278" y="2969" font-size="17" fill="#455568" font-weight="400">Profiling explanation</text>
+</g>
+<g><rect x="16" y="2996" width="239" height="91" rx="7" fill="#ffffff" stroke="#d7e0eb" stroke-width="1.4"/>
+<text x="29" y="3023" font-size="18" fill="#244d7e" font-weight="650">Kernel Contracts</text>
+<text x="29" y="3049" font-size="17" fill="#455568" font-weight="400">Correctness specification</text>
+</g>
+<g><rect x="265" y="2996" width="239" height="91" rx="7" fill="#ffffff" stroke="#d7e0eb" stroke-width="1.4"/>
+<text x="278" y="3023" font-size="18" fill="#244d7e" font-weight="650">KernelArc</text>
+<text x="278" y="3049" font-size="17" fill="#455568" font-weight="400">Multi-agent strategy</text>
+<text x="278" y="3070" font-size="17" fill="#455568" font-weight="400">coordination</text>
+</g>
+<g><rect x="16" y="3097" width="239" height="91" rx="7" fill="#ffffff" stroke="#d7e0eb" stroke-width="1.4"/>
+<text x="29" y="3124" font-size="18" fill="#244d7e" font-weight="650">KernelAudit</text>
+<text x="29" y="3150" font-size="17" fill="#455568" font-weight="400">Validator contract</text>
+<text x="29" y="3171" font-size="17" fill="#455568" font-weight="400">auditing</text>
+</g>
+<g><rect x="265" y="3097" width="239" height="91" rx="7" fill="#ffffff" stroke="#d7e0eb" stroke-width="1.4"/>
+<text x="278" y="3124" font-size="18" fill="#244d7e" font-weight="650">KernelBand</text>
+<text x="278" y="3150" font-size="17" fill="#455568" font-weight="400">Hardware-aware MAB</text>
+</g>
+<g><rect x="16" y="3198" width="239" height="91" rx="7" fill="#ffffff" stroke="#d7e0eb" stroke-width="1.4"/>
+<text x="29" y="3225" font-size="18" fill="#244d7e" font-weight="650">KernelClaw</text>
+<text x="29" y="3251" font-size="17" fill="#455568" font-weight="400">Multi-agent dual memory</text>
+</g>
+<g><rect x="265" y="3198" width="239" height="91" rx="7" fill="#ffffff" stroke="#d7e0eb" stroke-width="1.4"/>
+<text x="278" y="3225" font-size="18" fill="#244d7e" font-weight="650">KernelFoundry</text>
+<text x="278" y="3251" font-size="17" fill="#455568" font-weight="400">Hardware-aware</text>
+<text x="278" y="3272" font-size="17" fill="#455568" font-weight="400">evolution</text>
+</g>
+<g><rect x="16" y="3299" width="239" height="112" rx="7" fill="#ffffff" stroke="#d7e0eb" stroke-width="1.4"/>
+<text x="29" y="3326" font-size="18" fill="#244d7e" font-weight="650">KernelFuser</text>
+<text x="29" y="3352" font-size="17" fill="#455568" font-weight="400">Forward and backward</text>
+<text x="29" y="3373" font-size="17" fill="#455568" font-weight="400">graph fusion</text>
+</g>
+<g><rect x="265" y="3299" width="239" height="112" rx="7" fill="#ffffff" stroke="#d7e0eb" stroke-width="1.4"/>
+<text x="278" y="3326" font-size="18" fill="#244d7e" font-weight="650">KernelOPT</text>
+<text x="278" y="3352" font-size="17" fill="#455568" font-weight="400">Dispatch-aware</text>
+<text x="278" y="3373" font-size="17" fill="#455568" font-weight="400">compiled-model</text>
+<text x="278" y="3394" font-size="17" fill="#455568" font-weight="400">optimization</text>
+</g>
+<g><rect x="16" y="3421" width="239" height="91" rx="7" fill="#ffffff" stroke="#d7e0eb" stroke-width="1.4"/>
+<text x="29" y="3448" font-size="18" fill="#244d7e" font-weight="650">LARK</text>
+<text x="29" y="3474" font-size="17" fill="#455568" font-weight="400">Lean-assisted kernel</text>
+<text x="29" y="3495" font-size="17" fill="#455568" font-weight="400">verification</text>
+</g>
+<g><rect x="265" y="3421" width="239" height="91" rx="7" fill="#ffffff" stroke="#d7e0eb" stroke-width="1.4"/>
+<text x="278" y="3448" font-size="18" fill="#244d7e" font-weight="650">Lightspeed</text>
+<text x="278" y="3474" font-size="17" fill="#455568" font-weight="400">Paired timing for kernel</text>
+<text x="278" y="3495" font-size="17" fill="#455568" font-weight="400">search</text>
+</g>
+<g><rect x="16" y="3522" width="239" height="91" rx="7" fill="#ffffff" stroke="#d7e0eb" stroke-width="1.4"/>
+<text x="29" y="3549" font-size="18" fill="#244d7e" font-weight="650">LLM4LLM</text>
+<text x="29" y="3575" font-size="17" fill="#455568" font-weight="400">Deployment-aware kernel</text>
+<text x="29" y="3596" font-size="17" fill="#455568" font-weight="400">optimization</text>
+</g>
+<g><rect x="265" y="3522" width="239" height="91" rx="7" fill="#ffffff" stroke="#d7e0eb" stroke-width="1.4"/>
+<text x="278" y="3549" font-size="18" fill="#244d7e" font-weight="650">MAGOS</text>
+<text x="278" y="3575" font-size="17" fill="#455568" font-weight="400">Joint graph and schedule</text>
+<text x="278" y="3596" font-size="17" fill="#455568" font-weight="400">search</text>
+</g>
+<g><rect x="16" y="3623" width="239" height="91" rx="7" fill="#ffffff" stroke="#d7e0eb" stroke-width="1.4"/>
+<text x="29" y="3650" font-size="18" fill="#244d7e" font-weight="650">MEAKO</text>
+<text x="29" y="3676" font-size="17" fill="#455568" font-weight="400">Expert ownership of</text>
+<text x="29" y="3697" font-size="17" fill="#455568" font-weight="400">kernel edits</text>
+</g>
+<g><rect x="265" y="3623" width="239" height="91" rx="7" fill="#ffffff" stroke="#d7e0eb" stroke-width="1.4"/>
+<text x="278" y="3650" font-size="18" fill="#244d7e" font-weight="650">MinExec Kernel</text>
+<text x="278" y="3676" font-size="17" fill="#455568" font-weight="400">Hotspot extraction</text>
+</g>
+<g><rect x="16" y="3724" width="239" height="91" rx="7" fill="#ffffff" stroke="#d7e0eb" stroke-width="1.4"/>
+<text x="29" y="3751" font-size="18" fill="#244d7e" font-weight="650">Model2Kernel</text>
+<text x="29" y="3777" font-size="17" fill="#455568" font-weight="400">Symbolic execution</text>
+<text x="29" y="3798" font-size="17" fill="#455568" font-weight="400">safety</text>
+</g>
+<g><rect x="265" y="3724" width="239" height="91" rx="7" fill="#ffffff" stroke="#d7e0eb" stroke-width="1.4"/>
+<text x="278" y="3751" font-size="18" fill="#244d7e" font-weight="650">OptiML</text>
+<text x="278" y="3777" font-size="17" fill="#455568" font-weight="400">Two-stage synthesis</text>
+</g>
+<g><rect x="16" y="3825" width="239" height="137" rx="7" fill="#ffffff" stroke="#d7e0eb" stroke-width="1.4"/>
+<text x="29" y="3852" font-size="18" fill="#244d7e" font-weight="650">Proving LLM-Generated</text>
+<text x="29" y="3875" font-size="18" fill="#244d7e" font-weight="650">GPU Kernels Correct</text>
+<text x="29" y="3898" font-size="18" fill="#244d7e" font-weight="650">and Safe</text>
+<text x="29" y="3924" font-size="17" fill="#455568" font-weight="400">Lean and VerCors</text>
+<text x="29" y="3945" font-size="17" fill="#455568" font-weight="400">verification</text>
+</g>
+<g><rect x="265" y="3825" width="239" height="137" rx="7" fill="#ffffff" stroke="#d7e0eb" stroke-width="1.4"/>
+<text x="278" y="3852" font-size="18" fill="#244d7e" font-weight="650">QiMeng-KernelAgent</text>
+<text x="278" y="3878" font-size="17" fill="#455568" font-weight="400">Feedback-action loop</text>
+<text x="278" y="3899" font-size="17" fill="#455568" font-weight="400">kernel agent</text>
+</g>
+<g><rect x="16" y="3972" width="239" height="112" rx="7" fill="#ffffff" stroke="#d7e0eb" stroke-width="1.4"/>
+<text x="29" y="3999" font-size="18" fill="#244d7e" font-weight="650">QScientist</text>
+<text x="29" y="4025" font-size="17" fill="#455568" font-weight="400">Agentic</text>
+<text x="29" y="4046" font-size="17" fill="#455568" font-weight="400">quantization-kernel</text>
+<text x="29" y="4067" font-size="17" fill="#455568" font-weight="400">co-design</text>
+</g>
+<g><rect x="265" y="3972" width="239" height="112" rx="7" fill="#ffffff" stroke="#d7e0eb" stroke-width="1.4"/>
+<text x="278" y="3999" font-size="18" fill="#244d7e" font-weight="650">Robust-KBench</text>
+<text x="278" y="4025" font-size="17" fill="#455568" font-weight="400">Agentic verification</text>
+</g>
+<g><rect x="16" y="4094" width="239" height="112" rx="7" fill="#ffffff" stroke="#d7e0eb" stroke-width="1.4"/>
+<text x="29" y="4121" font-size="18" fill="#244d7e" font-weight="650">RSI-Kernel</text>
+<text x="29" y="4147" font-size="17" fill="#455568" font-weight="400">Learning reusable search</text>
+<text x="29" y="4168" font-size="17" fill="#455568" font-weight="400">policies</text>
+</g>
+<g><rect x="265" y="4094" width="239" height="112" rx="7" fill="#ffffff" stroke="#d7e0eb" stroke-width="1.4"/>
+<text x="278" y="4121" font-size="18" fill="#244d7e" font-weight="650">RSInfer</text>
+<text x="278" y="4147" font-size="17" fill="#455568" font-weight="400">Transactional</text>
+<text x="278" y="4168" font-size="17" fill="#455568" font-weight="400">serving-engine</text>
+<text x="278" y="4189" font-size="17" fill="#455568" font-weight="400">hot-reload</text>
+</g>
+<g><rect x="16" y="4216" width="239" height="91" rx="7" fill="#ffffff" stroke="#d7e0eb" stroke-width="1.4"/>
+<text x="29" y="4243" font-size="18" fill="#244d7e" font-weight="650">SEIS</text>
+<text x="29" y="4269" font-size="17" fill="#455568" font-weight="400">Agentic inference-engine</text>
+<text x="29" y="4290" font-size="17" fill="#455568" font-weight="400">self-evolution</text>
+</g>
+<g><rect x="265" y="4216" width="239" height="91" rx="7" fill="#ffffff" stroke="#d7e0eb" stroke-width="1.4"/>
+<text x="278" y="4243" font-size="18" fill="#244d7e" font-weight="650">SKS</text>
+<text x="278" y="4269" font-size="17" fill="#455568" font-weight="400">Budgeted search with</text>
+<text x="278" y="4290" font-size="17" fill="#455568" font-weight="400">backup kernels</text>
+</g>
+<g><rect x="16" y="4317" width="239" height="91" rx="7" fill="#ffffff" stroke="#d7e0eb" stroke-width="1.4"/>
+<text x="29" y="4344" font-size="18" fill="#244d7e" font-weight="650">SOLAR</text>
+<text x="29" y="4370" font-size="17" fill="#455568" font-weight="400">SOL performance</text>
+<text x="29" y="4391" font-size="17" fill="#455568" font-weight="400">analysis</text>
+</g>
+<g><rect x="265" y="4317" width="239" height="91" rx="7" fill="#ffffff" stroke="#d7e0eb" stroke-width="1.4"/>
+<text x="278" y="4344" font-size="18" fill="#244d7e" font-weight="650">STARK</text>
+<text x="278" y="4370" font-size="17" fill="#455568" font-weight="400">Multi-agent team</text>
+</g>
+<g><rect x="16" y="4418" width="239" height="70" rx="7" fill="#ffffff" stroke="#d7e0eb" stroke-width="1.4"/>
+<text x="29" y="4445" font-size="18" fill="#244d7e" font-weight="650">StitchCUDA</text>
+<text x="29" y="4471" font-size="17" fill="#455568" font-weight="400">Multi-agent + RL</text>
+</g>
+<g><rect x="265" y="4418" width="239" height="70" rx="7" fill="#ffffff" stroke="#d7e0eb" stroke-width="1.4"/>
+<text x="278" y="4445" font-size="18" fill="#244d7e" font-weight="650">SwizzlePerf</text>
+<text x="278" y="4471" font-size="17" fill="#455568" font-weight="400">Hardware-aware LLM</text>
+</g>
+<g><rect x="16" y="4498" width="239" height="91" rx="7" fill="#ffffff" stroke="#d7e0eb" stroke-width="1.4"/>
+<text x="29" y="4525" font-size="18" fill="#244d7e" font-weight="650">TensorLean</text>
+<text x="29" y="4551" font-size="17" fill="#455568" font-weight="400">Production-kernel formal</text>
+<text x="29" y="4572" font-size="17" fill="#455568" font-weight="400">verification</text>
+</g>
+<g><rect x="265" y="4498" width="239" height="91" rx="7" fill="#ffffff" stroke="#d7e0eb" stroke-width="1.4"/>
+<text x="278" y="4525" font-size="18" fill="#244d7e" font-weight="650">Together Compiler</text>
+<text x="278" y="4551" font-size="17" fill="#455568" font-weight="400">Continual agentic</text>
+<text x="278" y="4572" font-size="17" fill="#455568" font-weight="400">inference compilation</text>
+</g>
+<g><rect x="16" y="4599" width="239" height="91" rx="7" fill="#ffffff" stroke="#d7e0eb" stroke-width="1.4"/>
+<text x="29" y="4626" font-size="18" fill="#244d7e" font-weight="650">Trainium Agent Memory</text>
+<text x="29" y="4652" font-size="17" fill="#455568" font-weight="400">Memory and time to</text>
+<text x="29" y="4673" font-size="17" fill="#455568" font-weight="400">verified kernels</text>
+</g>
+<g><rect x="265" y="4599" width="239" height="91" rx="7" fill="#ffffff" stroke="#d7e0eb" stroke-width="1.4"/>
+<text x="278" y="4626" font-size="18" fill="#244d7e" font-weight="650">TritonForge</text>
+<text x="278" y="4652" font-size="17" fill="#455568" font-weight="400">Profiling-guided</text>
+<text x="278" y="4673" font-size="17" fill="#455568" font-weight="400">optimization</text>
+</g>
+<g><rect x="16" y="4700" width="239" height="91" rx="7" fill="#ffffff" stroke="#d7e0eb" stroke-width="1.4"/>
+<text x="29" y="4727" font-size="18" fill="#244d7e" font-weight="650">VeriTile</text>
+<text x="29" y="4753" font-size="17" fill="#455568" font-weight="400">Lean proofs for Triton</text>
+<text x="29" y="4774" font-size="17" fill="#455568" font-weight="400">kernels</text>
+</g>
+<g><rect x="265" y="4700" width="239" height="91" rx="7" fill="#ffffff" stroke="#d7e0eb" stroke-width="1.4"/>
+<text x="278" y="4727" font-size="18" fill="#244d7e" font-weight="650">Warpline</text>
+<text x="278" y="4753" font-size="17" fill="#455568" font-weight="400">Binary-level warp tracing</text>
+</g>
+<g><rect x="16" y="4801" width="239" height="91" rx="7" fill="#ffffff" stroke="#d7e0eb" stroke-width="1.4"/>
+<text x="29" y="4828" font-size="18" fill="#244d7e" font-weight="650">WeaveProfiler</text>
+<text x="29" y="4854" font-size="17" fill="#455568" font-weight="400">Automated intra-kernel</text>
+<text x="29" y="4875" font-size="17" fill="#455568" font-weight="400">profiling</text>
+</g>
+<g><rect x="265" y="4801" width="239" height="91" rx="7" fill="#ffffff" stroke="#d7e0eb" stroke-width="1.4"/>
+<text x="278" y="4828" font-size="18" fill="#244d7e" font-weight="650">Xe-Forge</text>
+<text x="278" y="4854" font-size="17" fill="#455568" font-weight="400">Intel GPU multi-stage</text>
+</g>
+<g><rect x="16" y="4902" width="239" height="91" rx="7" fill="#ffffff" stroke="#d7e0eb" stroke-width="1.4"/>
+<text x="29" y="4929" font-size="18" fill="#244d7e" font-weight="650">μSmith</text>
+<text x="29" y="4955" font-size="17" fill="#455568" font-weight="400">Specialized</text>
+<text x="29" y="4976" font-size="17" fill="#455568" font-weight="400">serving-engine factory</text>
+</g>
+<path d="M5 3h8v8H5z M19 21h8v8h-8z M5 21h8v8H5z M9 11v10 M9 14h10q4 0 4 4v3" transform="translate(18 1270) scale(.8)" fill="none" stroke="#486887" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="56" y="1291" font-size="21" fill="#1b314b" font-weight="650">Agentic Workflow</text>
+</g>
+<g aria-label="Data Assets">
+<rect x="0" y="5009" width="520" height="52" fill="#f3f6fa"/><path d="M0 5009H520" stroke="#ccd6e2" stroke-width="1.5"/>
+<g><rect x="16" y="5073" width="239" height="91" rx="7" fill="#ffffff" stroke="#d7e0eb" stroke-width="1.4"/>
+<text x="29" y="5100" font-size="18" fill="#244d7e" font-weight="650">AI-CUDA Archive</text>
+<text x="29" y="5126" font-size="17" fill="#455568" font-weight="400">Engineer trajectories</text>
+</g>
+<g><rect x="265" y="5073" width="239" height="91" rx="7" fill="#ffffff" stroke="#d7e0eb" stroke-width="1.4"/>
+<text x="278" y="5100" font-size="18" fill="#244d7e" font-weight="650">AMDKernelVault</text>
+<text x="278" y="5126" font-size="17" fill="#455568" font-weight="400">Execution-verified AMD</text>
+<text x="278" y="5147" font-size="17" fill="#455568" font-weight="400">kernel corpus</text>
+</g>
+<g><rect x="16" y="5174" width="239" height="70" rx="7" fill="#ffffff" stroke="#d7e0eb" stroke-width="1.4"/>
+<text x="29" y="5201" font-size="18" fill="#244d7e" font-weight="650">FlagGems</text>
+<text x="29" y="5227" font-size="17" fill="#455568" font-weight="400">Triton kernel library</text>
+</g>
+<g><rect x="265" y="5174" width="239" height="70" rx="7" fill="#ffffff" stroke="#d7e0eb" stroke-width="1.4"/>
+<text x="278" y="5201" font-size="18" fill="#244d7e" font-weight="650">FlashInfer</text>
+<text x="278" y="5227" font-size="17" fill="#455568" font-weight="400">Inference kernels</text>
+</g>
+<g><rect x="16" y="5254" width="239" height="70" rx="7" fill="#ffffff" stroke="#d7e0eb" stroke-width="1.4"/>
+<text x="29" y="5281" font-size="18" fill="#244d7e" font-weight="650">KB-samples</text>
+<text x="29" y="5307" font-size="17" fill="#455568" font-weight="400">Benchmark samples</text>
+</g>
+<g><rect x="265" y="5254" width="239" height="70" rx="7" fill="#ffffff" stroke="#d7e0eb" stroke-width="1.4"/>
+<text x="278" y="5281" font-size="18" fill="#244d7e" font-weight="650">KernelBook</text>
+<text x="278" y="5307" font-size="17" fill="#455568" font-weight="400">PyTorch→Triton pairs</text>
+</g>
+<g><rect x="16" y="5334" width="239" height="70" rx="7" fill="#ffffff" stroke="#d7e0eb" stroke-width="1.4"/>
+<text x="29" y="5361" font-size="18" fill="#244d7e" font-weight="650">Liger-Kernel</text>
+<text x="29" y="5387" font-size="17" fill="#455568" font-weight="400">Kernel library</text>
+</g>
+<g><rect x="265" y="5334" width="239" height="70" rx="7" fill="#ffffff" stroke="#d7e0eb" stroke-width="1.4"/>
+<text x="278" y="5361" font-size="18" fill="#244d7e" font-weight="650">Stack v2 HPC</text>
+<text x="278" y="5387" font-size="17" fill="#455568" font-weight="400">Code corpus</text>
+</g>
+<path d="M4 7a12 5 0 1 0 24 0a12 5 0 1 0-24 0v18a12 5 0 0 0 24 0V7 M4 16a12 5 0 0 0 24 0" transform="translate(18 5022) scale(.8)" fill="none" stroke="#486887" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="56" y="5043" font-size="21" fill="#1b314b" font-weight="650">Data Assets</text>
+</g>
+<g aria-label="Evaluation">
+<rect x="0" y="5420" width="520" height="52" fill="#f3f6fa"/><path d="M0 5420H520" stroke="#ccd6e2" stroke-width="1.5"/>
+<g><rect x="16" y="5484" width="239" height="91" rx="7" fill="#ffffff" stroke="#d7e0eb" stroke-width="1.4"/>
+<text x="29" y="5511" font-size="18" fill="#244d7e" font-weight="650">AscendArena</text>
+<text x="29" y="5537" font-size="17" fill="#455568" font-weight="400">Per-case regression</text>
+<text x="29" y="5558" font-size="17" fill="#455568" font-weight="400">limits</text>
+</g>
+<g><rect x="265" y="5484" width="239" height="91" rx="7" fill="#ffffff" stroke="#d7e0eb" stroke-width="1.4"/>
+<text x="278" y="5511" font-size="18" fill="#244d7e" font-weight="650">AscendGYM</text>
+<text x="278" y="5537" font-size="17" fill="#455568" font-weight="400">Ascend NPU kernel</text>
+<text x="278" y="5558" font-size="17" fill="#455568" font-weight="400">optimization</text>
+</g>
+<g><rect x="16" y="5585" width="239" height="91" rx="7" fill="#ffffff" stroke="#d7e0eb" stroke-width="1.4"/>
+<text x="29" y="5612" font-size="18" fill="#244d7e" font-weight="650">BackendBench</text>
+<text x="29" y="5638" font-size="17" fill="#455568" font-weight="400">Backend generalization</text>
+</g>
+<g><rect x="265" y="5585" width="239" height="91" rx="7" fill="#ffffff" stroke="#d7e0eb" stroke-width="1.4"/>
+<text x="278" y="5612" font-size="18" fill="#244d7e" font-weight="650">Beyond Speedups</text>
+<text x="278" y="5638" font-size="17" fill="#455568" font-weight="400">Correctness and shape</text>
+<text x="278" y="5659" font-size="17" fill="#455568" font-weight="400">coverage</text>
+</g>
+<g><rect x="16" y="5686" width="239" height="91" rx="7" fill="#ffffff" stroke="#d7e0eb" stroke-width="1.4"/>
+<text x="29" y="5713" font-size="18" fill="#244d7e" font-weight="650">CANN Bench 2</text>
+<text x="29" y="5739" font-size="17" fill="#455568" font-weight="400">Hardware-aware NPU</text>
+<text x="29" y="5760" font-size="17" fill="#455568" font-weight="400">scoring</text>
+</g>
+<g><rect x="265" y="5686" width="239" height="91" rx="7" fill="#ffffff" stroke="#d7e0eb" stroke-width="1.4"/>
+<text x="278" y="5713" font-size="18" fill="#244d7e" font-weight="650">ComputeEval</text>
+<text x="278" y="5739" font-size="17" fill="#455568" font-weight="400">CUDA LLM eval</text>
+</g>
+<g><rect x="16" y="5787" width="239" height="91" rx="7" fill="#ffffff" stroke="#d7e0eb" stroke-width="1.4"/>
+<text x="29" y="5814" font-size="18" fill="#244d7e" font-weight="650">Contract-Grade Verifier</text>
+<text x="29" y="5840" font-size="17" fill="#455568" font-weight="400">Adversarial correctness</text>
+<text x="29" y="5861" font-size="17" fill="#455568" font-weight="400">verification</text>
+</g>
+<g><rect x="265" y="5787" width="239" height="91" rx="7" fill="#ffffff" stroke="#d7e0eb" stroke-width="1.4"/>
+<text x="278" y="5814" font-size="18" fill="#244d7e" font-weight="650">CUDABench</text>
+<text x="278" y="5840" font-size="17" fill="#455568" font-weight="400">Text-to-CUDA</text>
+</g>
+<g><rect x="16" y="5888" width="239" height="91" rx="7" fill="#ffffff" stroke="#d7e0eb" stroke-width="1.4"/>
+<text x="29" y="5915" font-size="18" fill="#244d7e" font-weight="650">D2K-Bench</text>
+<text x="29" y="5941" font-size="17" fill="#455568" font-weight="400">Design-guided kernel</text>
+<text x="29" y="5962" font-size="17" fill="#455568" font-weight="400">translation</text>
+</g>
+<g><rect x="265" y="5888" width="239" height="91" rx="7" fill="#ffffff" stroke="#d7e0eb" stroke-width="1.4"/>
+<text x="278" y="5915" font-size="18" fill="#244d7e" font-weight="650">Dragstrip</text>
+<text x="278" y="5941" font-size="17" fill="#455568" font-weight="400">End-to-end GPU porting</text>
+<text x="278" y="5962" font-size="17" fill="#455568" font-weight="400">benchmarks</text>
+</g>
+<g><rect x="16" y="5989" width="239" height="91" rx="7" fill="#ffffff" stroke="#d7e0eb" stroke-width="1.4"/>
+<text x="29" y="6016" font-size="18" fill="#244d7e" font-weight="650">EquiBench</text>
+<text x="29" y="6042" font-size="17" fill="#455568" font-weight="400">Equivalence checking</text>
+</g>
+<g><rect x="265" y="5989" width="239" height="91" rx="7" fill="#ffffff" stroke="#d7e0eb" stroke-width="1.4"/>
+<text x="278" y="6016" font-size="18" fill="#244d7e" font-weight="650">FastKernels</text>
+<text x="278" y="6042" font-size="17" fill="#455568" font-weight="400">Production inference</text>
+<text x="278" y="6063" font-size="17" fill="#455568" font-weight="400">alignment</text>
+</g>
+<g><rect x="16" y="6090" width="239" height="70" rx="7" fill="#ffffff" stroke="#d7e0eb" stroke-width="1.4"/>
+<text x="29" y="6117" font-size="18" fill="#244d7e" font-weight="650">FlashInfer-Bench</text>
+<text x="29" y="6143" font-size="17" fill="#455568" font-weight="400">Inference virtuous cycle</text>
+</g>
+<g><rect x="265" y="6090" width="239" height="70" rx="7" fill="#ffffff" stroke="#d7e0eb" stroke-width="1.4"/>
+<text x="278" y="6117" font-size="18" fill="#244d7e" font-weight="650">GPUFLOPBench</text>
+<text x="278" y="6143" font-size="17" fill="#455568" font-weight="400">FLOP reasoning</text>
+</g>
+<g><rect x="16" y="6170" width="239" height="91" rx="7" fill="#ffffff" stroke="#d7e0eb" stroke-width="1.4"/>
+<text x="29" y="6197" font-size="18" fill="#244d7e" font-weight="650">HeCBench</text>
+<text x="29" y="6223" font-size="17" fill="#455568" font-weight="400">Heterogeneous suite</text>
+</g>
+<g><rect x="265" y="6170" width="239" height="91" rx="7" fill="#ffffff" stroke="#d7e0eb" stroke-width="1.4"/>
+<text x="278" y="6197" font-size="18" fill="#244d7e" font-weight="650">HPCAgent-Bench</text>
+<text x="278" y="6223" font-size="17" fill="#455568" font-weight="400">Agent harness and skill</text>
+<text x="278" y="6244" font-size="17" fill="#455568" font-weight="400">benchmarking</text>
+</g>
+<g><rect x="16" y="6271" width="239" height="112" rx="7" fill="#ffffff" stroke="#d7e0eb" stroke-width="1.4"/>
+<text x="29" y="6298" font-size="18" fill="#244d7e" font-weight="650">InferenceBench</text>
+<text x="29" y="6324" font-size="17" fill="#455568" font-weight="400">Open-ended</text>
+<text x="29" y="6345" font-size="17" fill="#455568" font-weight="400">inference-serving</text>
+<text x="29" y="6366" font-size="17" fill="#455568" font-weight="400">optimization</text>
+</g>
+<g><rect x="265" y="6271" width="239" height="112" rx="7" fill="#ffffff" stroke="#d7e0eb" stroke-width="1.4"/>
+<text x="278" y="6298" font-size="18" fill="#244d7e" font-weight="650">Infrathon</text>
+<text x="278" y="6324" font-size="17" fill="#455568" font-weight="400">Long-horizon AI</text>
+<text x="278" y="6345" font-size="17" fill="#455568" font-weight="400">infrastructure optimization</text>
+</g>
+<g><rect x="16" y="6393" width="239" height="91" rx="7" fill="#ffffff" stroke="#d7e0eb" stroke-width="1.4"/>
+<text x="29" y="6420" font-size="18" fill="#244d7e" font-weight="650">ISO-Bench</text>
+<text x="29" y="6446" font-size="17" fill="#455568" font-weight="400">Real-world inference</text>
+<text x="29" y="6467" font-size="17" fill="#455568" font-weight="400">optimization patches</text>
+</g>
+<g><rect x="265" y="6393" width="239" height="91" rx="7" fill="#ffffff" stroke="#d7e0eb" stroke-width="1.4"/>
+<text x="278" y="6420" font-size="18" fill="#244d7e" font-weight="650">KACoBench</text>
+<text x="278" y="6446" font-size="17" fill="#455568" font-weight="400">Kernel-algorithm</text>
+<text x="278" y="6467" font-size="17" fill="#455568" font-weight="400">co-optimization</text>
+</g>
+<g><rect x="16" y="6494" width="239" height="91" rx="7" fill="#ffffff" stroke="#d7e0eb" stroke-width="1.4"/>
+<text x="29" y="6521" font-size="18" fill="#244d7e" font-weight="650">KernelBench</text>
+<text x="29" y="6547" font-size="17" fill="#455568" font-weight="400">Correctness + speedup</text>
+</g>
+<g><rect x="265" y="6494" width="239" height="91" rx="7" fill="#ffffff" stroke="#d7e0eb" stroke-width="1.4"/>
+<text x="278" y="6521" font-size="18" fill="#244d7e" font-weight="650">KernelBench-Verified</text>
+<text x="278" y="6547" font-size="17" fill="#455568" font-weight="400">Robust KernelBench</text>
+<text x="278" y="6568" font-size="17" fill="#455568" font-weight="400">evaluation</text>
+</g>
+<g><rect x="16" y="6595" width="239" height="70" rx="7" fill="#ffffff" stroke="#d7e0eb" stroke-width="1.4"/>
+<text x="29" y="6622" font-size="18" fill="#244d7e" font-weight="650">KernelBenchX</text>
+<text x="29" y="6648" font-size="17" fill="#455568" font-weight="400">Failure analysis</text>
+</g>
+<g><rect x="265" y="6595" width="239" height="70" rx="7" fill="#ffffff" stroke="#d7e0eb" stroke-width="1.4"/>
+<text x="278" y="6622" font-size="18" fill="#244d7e" font-weight="650">KernelCraft</text>
+<text x="278" y="6648" font-size="17" fill="#455568" font-weight="400">Emerging hardware</text>
+</g>
+<g><rect x="16" y="6675" width="239" height="91" rx="7" fill="#ffffff" stroke="#d7e0eb" stroke-width="1.4"/>
+<text x="29" y="6702" font-size="18" fill="#244d7e" font-weight="650">KernelGenBench</text>
+<text x="29" y="6728" font-size="17" fill="#455568" font-weight="400">Multi-source and</text>
+<text x="29" y="6749" font-size="17" fill="#455568" font-weight="400">multi-chip evaluation</text>
+</g>
+<g><rect x="265" y="6675" width="239" height="91" rx="7" fill="#ffffff" stroke="#d7e0eb" stroke-width="1.4"/>
+<text x="278" y="6702" font-size="18" fill="#244d7e" font-weight="650">KernelRank</text>
+<text x="278" y="6728" font-size="17" fill="#455568" font-weight="400">Cross-platform kernel</text>
+<text x="278" y="6749" font-size="17" fill="#455568" font-weight="400">optimization</text>
+</g>
+<g><rect x="16" y="6776" width="239" height="91" rx="7" fill="#ffffff" stroke="#d7e0eb" stroke-width="1.4"/>
+<text x="29" y="6803" font-size="18" fill="#244d7e" font-weight="650">LMSysDojo</text>
+<text x="29" y="6829" font-size="17" fill="#455568" font-weight="400">Replaying serving</text>
+<text x="29" y="6850" font-size="17" fill="#455568" font-weight="400">optimization patches</text>
+</g>
+<g><rect x="265" y="6776" width="239" height="91" rx="7" fill="#ffffff" stroke="#d7e0eb" stroke-width="1.4"/>
+<text x="278" y="6803" font-size="18" fill="#244d7e" font-weight="650">MetaKernelBench</text>
+<text x="278" y="6829" font-size="17" fill="#455568" font-weight="400">Kernel knowledge</text>
+<text x="278" y="6850" font-size="17" fill="#455568" font-weight="400">transfer</text>
+</g>
+<g><rect x="16" y="6877" width="239" height="70" rx="7" fill="#ffffff" stroke="#d7e0eb" stroke-width="1.4"/>
+<text x="29" y="6904" font-size="18" fill="#244d7e" font-weight="650">MultiKernelBench</text>
+<text x="29" y="6930" font-size="17" fill="#455568" font-weight="400">Multi-backend</text>
+</g>
+<g><rect x="265" y="6877" width="239" height="70" rx="7" fill="#ffffff" stroke="#d7e0eb" stroke-width="1.4"/>
+<text x="278" y="6904" font-size="18" fill="#244d7e" font-weight="650">NPUEval</text>
+<text x="278" y="6930" font-size="17" fill="#455568" font-weight="400">NPU kernel eval</text>
+</g>
+<g><rect x="16" y="6957" width="239" height="91" rx="7" fill="#ffffff" stroke="#d7e0eb" stroke-width="1.4"/>
+<text x="29" y="6984" font-size="18" fill="#244d7e" font-weight="650">PallasBench</text>
+<text x="29" y="7010" font-size="17" fill="#455568" font-weight="400">Expert TPU kernels as</text>
+<text x="29" y="7031" font-size="17" fill="#455568" font-weight="400">baselines</text>
+</g>
+<g><rect x="265" y="6957" width="239" height="91" rx="7" fill="#ffffff" stroke="#d7e0eb" stroke-width="1.4"/>
+<text x="278" y="6984" font-size="18" fill="#244d7e" font-weight="650">ParEval</text>
+<text x="278" y="7010" font-size="17" fill="#455568" font-weight="400">Parallel code eval</text>
+</g>
+<g><rect x="16" y="7058" width="239" height="112" rx="7" fill="#ffffff" stroke="#d7e0eb" stroke-width="1.4"/>
+<text x="29" y="7085" font-size="18" fill="#244d7e" font-weight="650">PTXBench</text>
+<text x="29" y="7111" font-size="17" fill="#455568" font-weight="400">Architecture-specific</text>
+<text x="29" y="7132" font-size="17" fill="#455568" font-weight="400">PTX evaluation and</text>
+<text x="29" y="7153" font-size="17" fill="#455568" font-weight="400">adaptation</text>
+</g>
+<g><rect x="265" y="7058" width="239" height="112" rx="7" fill="#ffffff" stroke="#d7e0eb" stroke-width="1.4"/>
+<text x="278" y="7085" font-size="18" fill="#244d7e" font-weight="650">RooflineBench</text>
+<text x="278" y="7111" font-size="17" fill="#455568" font-weight="400">Roofline analysis</text>
+</g>
+<g><rect x="16" y="7180" width="239" height="112" rx="7" fill="#ffffff" stroke="#d7e0eb" stroke-width="1.4"/>
+<text x="29" y="7207" font-size="18" fill="#244d7e" font-weight="650">RSI-Inference Bench</text>
+<text x="29" y="7233" font-size="17" fill="#455568" font-weight="400">Long-horizon</text>
+<text x="29" y="7254" font-size="17" fill="#455568" font-weight="400">self-improving inference</text>
+<text x="29" y="7275" font-size="17" fill="#455568" font-weight="400">systems</text>
+</g>
+<g><rect x="265" y="7180" width="239" height="112" rx="7" fill="#ffffff" stroke="#d7e0eb" stroke-width="1.4"/>
+<text x="278" y="7207" font-size="18" fill="#244d7e" font-weight="650">SiliconBench</text>
+<text x="278" y="7233" font-size="17" fill="#455568" font-weight="400">Unified-memory LLM</text>
+<text x="278" y="7254" font-size="17" fill="#455568" font-weight="400">serving evaluation</text>
+</g>
+<g><rect x="16" y="7302" width="239" height="91" rx="7" fill="#ffffff" stroke="#d7e0eb" stroke-width="1.4"/>
+<text x="29" y="7329" font-size="18" fill="#244d7e" font-weight="650">SOL-ExecBench</text>
+<text x="29" y="7355" font-size="17" fill="#455568" font-weight="400">Speed-of-light</text>
+</g>
+<g><rect x="265" y="7302" width="239" height="91" rx="7" fill="#ffffff" stroke="#d7e0eb" stroke-width="1.4"/>
+<text x="278" y="7329" font-size="18" fill="#244d7e" font-weight="650">SWE-KERNEL-BENCH</text>
+<text x="278" y="7355" font-size="17" fill="#455568" font-weight="400">Merged GPU optimization</text>
+<text x="278" y="7376" font-size="17" fill="#455568" font-weight="400">patches</text>
+</g>
+<g><rect x="16" y="7403" width="239" height="112" rx="7" fill="#ffffff" stroke="#d7e0eb" stroke-width="1.4"/>
+<text x="29" y="7430" font-size="18" fill="#244d7e" font-weight="650">SWE-Serve</text>
+<text x="29" y="7456" font-size="17" fill="#455568" font-weight="400">Production</text>
+<text x="29" y="7477" font-size="17" fill="#455568" font-weight="400">inference-engineering</text>
+<text x="29" y="7498" font-size="17" fill="#455568" font-weight="400">evaluation</text>
+</g>
+<g><rect x="265" y="7403" width="239" height="112" rx="7" fill="#ffffff" stroke="#d7e0eb" stroke-width="1.4"/>
+<text x="278" y="7430" font-size="18" fill="#244d7e" font-weight="650">The Price of Control</text>
+<text x="278" y="7456" font-size="17" fill="#455568" font-weight="400">Profiling across GPU</text>
+<text x="278" y="7477" font-size="17" fill="#455568" font-weight="400">languages</text>
+</g>
+<g><rect x="16" y="7525" width="239" height="91" rx="7" fill="#ffffff" stroke="#d7e0eb" stroke-width="1.4"/>
+<text x="29" y="7552" font-size="18" fill="#244d7e" font-weight="650">TritonBench</text>
+<text x="29" y="7578" font-size="17" fill="#455568" font-weight="400">Triton operators</text>
+</g>
+<g><rect x="265" y="7525" width="239" height="91" rx="7" fill="#ffffff" stroke="#d7e0eb" stroke-width="1.4"/>
+<text x="278" y="7552" font-size="18" fill="#244d7e" font-weight="650">VitaKernels</text>
+<text x="278" y="7578" font-size="17" fill="#455568" font-weight="400">Kernels from scientific AI</text>
+<text x="278" y="7599" font-size="17" fill="#455568" font-weight="400">models</text>
+</g>
+<path d="M5 26a14 14 0 1 1 22 0H5z M16 19l7-8 M16 8v2 M7 17h2 M23 17h2 M8.5 10.5l1.5 1.5 M14 19a2 2 0 1 0 4 0a2 2 0 1 0-4 0" transform="translate(18 5433) scale(.8)" fill="none" stroke="#486887" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="56" y="5454" font-size="21" fill="#1b314b" font-weight="650">Evaluation</text>
+</g>
+<g aria-label="Integrated Systems">
+<rect x="0" y="7632" width="520" height="52" fill="#f3f6fa"/><path d="M0 7632H520" stroke="#ccd6e2" stroke-width="1.5"/>
+<g><rect x="16" y="7696" width="239" height="91" rx="7" fill="#ffffff" stroke="#d7e0eb" stroke-width="1.4"/>
+<text x="29" y="7723" font-size="18" fill="#244d7e" font-weight="650">ACEMD Engine</text>
+<text x="29" y="7749" font-size="17" fill="#455568" font-weight="400">Molecular dynamics on</text>
+<text x="29" y="7770" font-size="17" fill="#455568" font-weight="400">GPUs</text>
+</g>
+<g><rect x="265" y="7696" width="239" height="91" rx="7" fill="#ffffff" stroke="#d7e0eb" stroke-width="1.4"/>
+<text x="278" y="7723" font-size="18" fill="#244d7e" font-weight="650">AKO4ALL</text>
+<text x="278" y="7749" font-size="17" fill="#455568" font-weight="400">Agentic optimization</text>
+</g>
+<g><rect x="16" y="7797" width="239" height="91" rx="7" fill="#ffffff" stroke="#d7e0eb" stroke-width="1.4"/>
+<text x="29" y="7824" font-size="18" fill="#244d7e" font-weight="650">AMMO</text>
+<text x="29" y="7850" font-size="17" fill="#455568" font-weight="400">Kernel integration in</text>
+<text x="29" y="7871" font-size="17" fill="#455568" font-weight="400">vLLM</text>
+</g>
+<g><rect x="265" y="7797" width="239" height="91" rx="7" fill="#ffffff" stroke="#d7e0eb" stroke-width="1.4"/>
+<text x="278" y="7824" font-size="18" fill="#244d7e" font-weight="650">Assay</text>
+<text x="278" y="7850" font-size="17" fill="#455568" font-weight="400">Throughput and model</text>
+<text x="278" y="7871" font-size="17" fill="#455568" font-weight="400">quality</text>
+</g>
+<g><rect x="16" y="7898" width="239" height="91" rx="7" fill="#ffffff" stroke="#d7e0eb" stroke-width="1.4"/>
+<text x="29" y="7925" font-size="18" fill="#244d7e" font-weight="650">Auto-KForge</text>
+<text x="29" y="7951" font-size="17" fill="#455568" font-weight="400">Hardware-specific skills</text>
+<text x="29" y="7972" font-size="17" fill="#455568" font-weight="400">for kernel generation</text>
+</g>
+<g><rect x="265" y="7898" width="239" height="91" rx="7" fill="#ffffff" stroke="#d7e0eb" stroke-width="1.4"/>
+<text x="278" y="7925" font-size="18" fill="#244d7e" font-weight="650">AutoKernel (TPU)</text>
+<text x="278" y="7951" font-size="17" fill="#455568" font-weight="400">Fusion across HLO</text>
+<text x="278" y="7972" font-size="17" fill="#455568" font-weight="400">boundaries</text>
+</g>
+<g><rect x="16" y="7999" width="239" height="91" rx="7" fill="#ffffff" stroke="#d7e0eb" stroke-width="1.4"/>
+<text x="29" y="8026" font-size="18" fill="#244d7e" font-weight="650">KCert</text>
+<text x="29" y="8052" font-size="17" fill="#455568" font-weight="400">Verified GPU-kernel</text>
+<text x="29" y="8073" font-size="17" fill="#455568" font-weight="400">compilation</text>
+</g>
+<g><rect x="265" y="7999" width="239" height="91" rx="7" fill="#ffffff" stroke="#d7e0eb" stroke-width="1.4"/>
+<text x="278" y="8026" font-size="18" fill="#244d7e" font-weight="650">KDA</text>
+<text x="278" y="8052" font-size="17" fill="#455568" font-weight="400">Kernel workflows for</text>
+<text x="278" y="8073" font-size="17" fill="#455568" font-weight="400">LLM serving</text>
+</g>
+<g><rect x="16" y="8100" width="239" height="70" rx="7" fill="#ffffff" stroke="#d7e0eb" stroke-width="1.4"/>
+<text x="29" y="8127" font-size="18" fill="#244d7e" font-weight="650">KernelEvolve</text>
+<text x="29" y="8153" font-size="17" fill="#455568" font-weight="400">Evolutionary system</text>
+</g>
+<g><rect x="265" y="8100" width="239" height="70" rx="7" fill="#ffffff" stroke="#d7e0eb" stroke-width="1.4"/>
+<text x="278" y="8127" font-size="18" fill="#244d7e" font-weight="650">KernelFalcon</text>
+<text x="278" y="8153" font-size="17" fill="#455568" font-weight="400">Deep agents</text>
+</g>
+<g><rect x="16" y="8180" width="239" height="70" rx="7" fill="#ffffff" stroke="#d7e0eb" stroke-width="1.4"/>
+<text x="29" y="8207" font-size="18" fill="#244d7e" font-weight="650">KernelMem</text>
+<text x="29" y="8233" font-size="17" fill="#455568" font-weight="400">Memory + multi-agent</text>
+</g>
+<g><rect x="265" y="8180" width="239" height="70" rx="7" fill="#ffffff" stroke="#d7e0eb" stroke-width="1.4"/>
+<text x="278" y="8207" font-size="18" fill="#244d7e" font-weight="650">KernelOwl</text>
+<text x="278" y="8233" font-size="17" fill="#455568" font-weight="400">Self-evolving platform</text>
+</g>
+<g><rect x="16" y="8260" width="239" height="91" rx="7" fill="#ffffff" stroke="#d7e0eb" stroke-width="1.4"/>
+<text x="29" y="8287" font-size="18" fill="#244d7e" font-weight="650">KForge</text>
+<text x="29" y="8313" font-size="17" fill="#455568" font-weight="400">Cross-platform synthesis</text>
+</g>
+<g><rect x="265" y="8260" width="239" height="91" rx="7" fill="#ffffff" stroke="#d7e0eb" stroke-width="1.4"/>
+<text x="278" y="8287" font-size="18" fill="#244d7e" font-weight="650">RedRSI-Serve</text>
+<text x="278" y="8313" font-size="17" fill="#455568" font-weight="400">Serving optimization</text>
+<text x="278" y="8334" font-size="17" fill="#455568" font-weight="400">across accelerators</text>
+</g>
+<path d="M6 6h20v20H6z M11 11h10v10H11z M11 2v4m5 0V2m5 0v4 M11 26v4m5 0v-4m5 0v4 M2 11h4m0 5H2m0 5h4 M26 11h4m0 5h-4m0 5h4" transform="translate(18 7645) scale(.8)" fill="none" stroke="#486887" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="56" y="7666" font-size="21" fill="#1b314b" font-weight="650">Integrated Systems</text>
+</g>
+<rect x=".75" y=".75" width="518.5" height="8365.5" fill="none" stroke="#ccd6e2" stroke-width="1.5"/>
+</g></svg>

@@ -239,16 +239,9 @@ def build_chinese_landscape_block(en_readme: str, en: dict, zh: dict) -> str:
         "# validate + render + sync README",
         f"# {zh['landscape_cmd_comment']}",
     )
-    block = block.replace("Selected milestones", zh["curated_timeline"])
+    for key in ("curated_timeline", "full_timeline_summary", "category_map_summary"):
+        block = block.replace(en[key], zh[key])
     block = block.replace("Map maintenance", zh["map_maintenance"])
-    block = block.replace(
-        "<summary><b>Full timeline (all curated entries + pending items)</b></summary>",
-        f"<summary>{zh['full_timeline_summary']}</summary>",
-    )
-    block = block.replace(
-        "<summary><b>Category map (5-column flowchart)</b></summary>",
-        f"<summary>{zh['category_map_summary']}</summary>",
-    )
     block = block.replace("### Maintenance Quick Reference", zh["maintenance_heading"])
     mt = zh["maintenance_table"]
     block = re.sub(

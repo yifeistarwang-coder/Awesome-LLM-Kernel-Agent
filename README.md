@@ -62,442 +62,49 @@ GPU kernel programming (CUDA, Triton, HIP, etc.) requires deep expertise in para
 
 ## 🗺 Landscape Map
 
-<!-- LANDSCAPE-SWIMLANES:BEGIN -->
-
-<a href="llm_kernel_agent_landscape/figures/landscape_swimlanes.en.svg">
-  <picture>
-    <source media="(max-width: 640px)" srcset="llm_kernel_agent_landscape/figures/landscape_swimlanes_compact.en.svg">
-    <img src="llm_kernel_agent_landscape/figures/landscape_swimlanes.en.svg" alt="Kernel agent research by period across models, agents, datasets, benchmarks and systems" width="100%">
-  </picture>
-</a>
-
-Each circle shows the number of entries for that period. [View full size with examples](llm_kernel_agent_landscape/figures/landscape_swimlanes.en.svg)
-
-<!-- LANDSCAPE-SWIMLANES:END -->
-
-<details>
+<details open>
 <summary><b>Selected milestones</b></summary>
 
 <!-- LANDSCAPE-TIMELINE-REPORT:BEGIN -->
 
-```mermaid
-timeline
-    title LLM Kernel Agent Field Timeline (Curated)
-    2023-09 : Comparing Llama-2 and GPT-3 LLMs for HPC kernels generation
-    2025-02 : KernelBench
-             : TritonBench
-             : Adaptive Self-improvement LLM Agentic System for ML Library Development
-    2025-06 : CUDA-LLM
-             : GPU Kernel Scientist
-             : Kevin
-    2025-07 : AutoTriton
-             : CUDA-L1
-             : GEAK
-             : MultiKernelBench
-    2025-09 : Sparse CUDA
-             : Astra
-             : Robust-KBench
-    2025-11 : CudaForge
-             : AccelOpt
-             : KForge
-    2025-12 : cuPilot
-             : MinExec Kernel
-             : CUDA-L2
-    2026-01 : AscendKernelGen
-             : AscendCraft
-    2026-02 : Dr. Kernel
-             : OptiML
-    2026-03 : AutoKernel
-             : KernelFoundry
-             : DRTriton
-             : CUDABench
-             : Model2Kernel
-    2026-04 : KEET
-             : Kernel Contracts
-             : Xe-Forge
-    2026-05 : KernelBenchX
-             : FastKernels
-    2026-06 : SOLAR
-             : daVinci-kernel
-             : AutoMegaKernel
-             : MusaCoder
-    2026-08 : CAKE
-             : Contour
-             : Contract-Grade Verifier
-    2026-12 : SWE-KERNEL-BENCH
-             : VeriTile
-             : RSI-Kernel
-             : KDA
-```
+<a href="llm_kernel_agent_landscape/figures/landscape_swimlanes_report_timeline.en.svg">
+  <picture>
+    <source media="(max-width: 640px)" srcset="llm_kernel_agent_landscape/figures/landscape_swimlanes_report_timeline_compact.en.svg">
+    <img src="llm_kernel_agent_landscape/figures/landscape_swimlanes_report_timeline.en.svg" alt="Selected milestones by research area and month" width="100%">
+  </picture>
+</a>
 
 <!-- LANDSCAPE-TIMELINE-REPORT:END -->
 
 </details>
 
 <details>
-<summary><b>Full timeline (all curated entries + pending items)</b></summary>
+<summary><b>Full timeline</b></summary>
 
 <!-- LANDSCAPE-TIMELINE-FULL:BEGIN -->
 
-```mermaid
-timeline
-    title LLM Kernel Agent Full Timeline (All Curated Entries)
-    2023-09 : Comparing Llama-2 and GPT-3 LLMs for HPC kernels generation
-    2024-06 : Stack v2 HPC
-             : FlagGems
-             : ParEval
-    2025-02 : AI CUDA Engineer
-             : AI-CUDA Archive
-             : KernelBench
-             : TritonBench
-             : EquiBench
-             : Adaptive Self-improvement LLM Agentic System for ML Library Development
-    2025-04 : ComputeEval
-    2025-05 : KernelBook
-    2025-06 : Kevin
-             : KernelLLM
-             : CUDA-LLM
-             : GPU Kernel Scientist
-             : FlashInfer
-             : HeCBench
-    2025-07 : AutoTriton
-             : CUDA-L1
-             : GEAK
-             : MultiKernelBench
-             : NPUEval
-    2025-08 : CudaLLM
-             : SwizzlePerf
-    2025-09 : Sparse CUDA
-             : Astra
-             : Robust-KBench
-             : KB-samples
-    2025-10 : TritonRL
-             : ConCuR
-             : Transfer CUDA
-             : STARK
-             : EvoEngineer
-    2025-11 : QiMeng-Kernel
-             : CudaForge
-             : AccelOpt
-             : KernelBand
-             : BackendBench
-             : KForge
-             : KernelEvolve
-             : KernelFalcon
-    2025-12 : CUDA-L2
-             : TritonForge
-             : GPUFLOPBench
-             : cuPilot
-             : MinExec Kernel
-    2026-01 : MaxCode
-             : AscendKernelGen
-             : Liger-Kernel
-             : FlashInfer-Bench
-             : AscendCraft
-    2026-02 : CUDA Agent
-             : Dr. Kernel
-             : K-Search
-             : RooflineBench
-             : OptiML
-             : ISO-Bench
-    2026-03 : InCoder-32B
-             : KernelClaw
-             : StitchCUDA
-             : CUCo
-             : CUDABench
-             : SOL-ExecBench
-             : KernelCraft
-             : AutoKernel
-             : KernelMem
-             : AKO4ALL
-             : KernelFoundry
-             : DRTriton
-             : Model2Kernel
-             : KernelOwl
-    2026-04 : FACT
-             : Ave
-             : AdaExplore
-             : Kernel Contracts
-             : CuTeGen
-    2026-05 : KEET
-             : FastKernels
-             : KernelBenchX
-             : Xe-Forge
-    2026-06 : MusaCoder
-             : AutoMegaKernel
-             : daVinci-kernel
-             : SOLAR
-             : KernelBench-Verified
-    2026-07 : Harness Engineering
-             : Atrex-Kernel-Agent
-             : InferenceBench
-             : KernelGenBench
-    2026-08 : LLM4LLM
-             : CUDA-Harness
-             : AsmEvo
-             : CAKE
-             : Contour
-             : PTXBench
-             : Contract-Grade Verifier
-             : KernelArc
-             : AMMO
-    2026-09 : AMDKernelVault
-             : KernelOPT
-             : FlashVector
-             : SWE-Serve
-             : AI as a Compiler
-             : ForgeMegakernel
-             : MaxKernel
-             : SiliconBench
-    2026-10 : JustGoal
-             : Evolving Agent Teams
-             : SEIS
-             : RSI-Inference Bench
-             : MetaKernelBench
-             : DuoDiscover
-             : HPCAgent-Bench
-             : D2K-Bench
-             : Proving LLM-Generated GPU Kernels Correct and Safe
-             : AscendArena
-             : Auto-KForge
-             : LMSysDojo
-    2026-11 : Together Compiler
-             : Infrathon
-             : Warpline
-             : Ask, Don't Equip
-             : AscendGYM
-             : KernelAudit
-             : LARK
-             : CompoundingKernel
-             : EngineTailor
-             : PallasBench
-             : The Price of Control
-             : CANN Bench 2
-    2026-12 : WeaveProfiler
-             : μSmith
-             : Correct but Unsafe
-             : KACoBench
-             : TensorLean
-             : RSInfer
-             : AscendLLM
-             : QScientist
-             : FleetRSI
-             : QiMeng-KernelAgent
-             : KCert
-             : Trainium Agent Memory
-             : SKS
-             : ACEMD Engine
-             : Beyond Speedups
-             : RedRSI-Serve
-             : Dragstrip
-             : KernelFuser
-             : SWE-KERNEL-BENCH
-             : VitaKernels
-             : MEAKO
-             : VeriTile
-             : KernelRank
-             : CuVerFlo
-             : Assay
-             : RSI-Kernel
-             : ARTISAN
-             : MAGOS
-             : Lightspeed
-             : AutoKernel (TPU)
-             : KDA
-```
+<a href="llm_kernel_agent_landscape/figures/landscape_swimlanes_full_timeline.en.svg">
+  <picture>
+    <source media="(max-width: 640px)" srcset="llm_kernel_agent_landscape/figures/landscape_swimlanes_full_timeline_compact.en.svg">
+    <img src="llm_kernel_agent_landscape/figures/landscape_swimlanes_full_timeline.en.svg" alt="All dated projects and external studies by research area and month" width="100%">
+  </picture>
+</a>
 
 <!-- LANDSCAPE-TIMELINE-FULL:END -->
 
 </details>
 
 <details>
-<summary><b>Category map (5-column flowchart)</b></summary>
+<summary><b>Category map by research area</b></summary>
 
 <!-- LANDSCAPE-CATEGORY-MAP:BEGIN -->
 
-```mermaid
-flowchart TB
-    subgraph llm4kernel["Model / Post-training"]
-        direction TB
-        autotrion["AutoTriton<br/><i>SFT + RL / Triton</i>"]
-        qimen_kernel["QiMeng-Kernel<br/><i>Hierarchical kernel model</i>"]
-        cuda_l1["CUDA-L1<br/><i>Contrastive RL</i>"]
-        cuda_l2["CUDA-L2<br/><i>RL for HGEMM</i>"]
-        concur["ConCuR<br/><i>Concise fine-tuning</i>"]
-        cudallm["CudaLLM<br/><i>CUDA fine-tuning</i>"]
-        kevin["Kevin<br/><i>Multi-turn RL</i>"]
-        sparse_cuda["Sparse CUDA<br/><i>Sparse + RL</i>"]
-        transfer_cuda["Transfer CUDA<br/><i>RAG transfer</i>"]
-        tritonrl["TritonRL<br/><i>RL for Triton</i>"]
-        ascendcraft["AscendCraft<br/><i>DSL-guided transcompilation</i>"]
-        ascend_kernelgen["AscendKernelGen<br/><i>NPU adaptation</i>"]
-        ascendllm["AscendLLM<br/><i>Ascend kernel post-training</i>"]
-        asmevo["AsmEvo<br/><i>Verified assembly-level optimization</i>"]
-        cake["CAKE<br/><i>Compiler-agent co-design</i>"]
-        cuda_agent["CUDA Agent<br/><i>Large-scale agentic RL</i>"]
-        cuda_harness["CUDA-Harness<br/><i>Verified Text2CUDA generation and evolution</i>"]
-        cutegen["CuTeGen<br/><i>CuTe generate-test-refine</i>"]
-        drtriton["DRTriton<br/><i>Synthetic-data RL</i>"]
-        dr_kernel["Dr. Kernel<br/><i>Triton RL</i>"]
-        incoder32b["InCoder-32B<br/><i>Industrial code LLM</i>"]
-        kernelllm["KernelLLM<br/><i>Kernel-specialized LLM</i>"]
-        maxcode["MaxCode<br/><i>Max-reward RL</i>"]
-        maxkernel["MaxKernel<br/><i>Multi-agent TPU kernel generation</i>"]
-        musacoder["MusaCoder<br/><i>Full-stack CUDA/MUSA RL</i>"]
-        autotrion ~~~ qimen_kernel ~~~ cuda_l1 ~~~ cuda_l2 ~~~ concur ~~~ cudallm ~~~ kevin ~~~ sparse_cuda ~~~ transfer_cuda ~~~ tritonrl ~~~ ascendcraft ~~~ ascend_kernelgen ~~~ ascendllm ~~~ asmevo ~~~ cake ~~~ cuda_agent ~~~ cuda_harness ~~~ cutegen ~~~ drtriton ~~~ dr_kernel ~~~ incoder32b ~~~ kernelllm ~~~ maxcode ~~~ maxkernel ~~~ musacoder
-    end
-    subgraph agent4kernel["Agentic Workflow"]
-        direction TB
-        cuda_llm["CUDA-LLM<br/><i>Prompt + execution feedback</i>"]
-        ai_cuda_engineer["AI CUDA Engineer<br/><i>Iterative discovery</i>"]
-        accelopt["AccelOpt<br/><i>Self-improving agent</i>"]
-        astra["Astra<br/><i>Multi-agent workflow</i>"]
-        cudaforge["CudaForge<br/><i>Hardware feedback</i>"]
-        evoengineer["EvoEngineer<br/><i>Code evolution</i>"]
-        geak["GEAK<br/><i>Triton agent + bench</i>"]
-        gpu_kernel_scientist["GPU Kernel Scientist<br/><i>Iterative optimization</i>"]
-        kernelband["KernelBand<br/><i>Hardware-aware MAB</i>"]
-        minimal_exec_kernel["MinExec Kernel<br/><i>Hotspot extraction</i>"]
-        robust_kbench["Robust-KBench<br/><i>Agentic verification</i>"]
-        stark["STARK<br/><i>Multi-agent team</i>"]
-        swizzleperf["SwizzlePerf<br/><i>Hardware-aware LLM</i>"]
-        tritonforge["TritonForge<br/><i>Profiling-guided optimization</i>"]
-        cupilot["cuPilot<br/><i>Strategy-coordinated evolution</i>"]
-        ai_as_compiler["AI as a Compiler<br/><i>Agentic Triton-to-PTX lowering</i>"]
-        artisan["ARTISAN<br/><i>Transfer from expert kernels</i>"]
-        adaexplore["AdaExplore<br/><i>Failure-driven search</i>"]
-        ask_dont_equip["Ask, Don't Equip<br/><i>Question-driven kernel optimization</i>"]
-        atrex_kernel_agent["Atrex-Kernel-Agent<br/><i>Production trace-driven optimization</i>"]
-        autokernel["AutoKernel<br/><i>Iterative agent-driven search</i>"]
-        automegakernel["AutoMegaKernel<br/><i>Megakernel agent harness</i>"]
-        argus["Ave<br/><i>Data-flow invariants</i>"]
-        cuco["CUCo<br/><i>Compute-comm co-design</i>"]
-        compoundingkernel["CompoundingKernel<br/><i>Self-improving kernel search</i>"]
-        zomboss["Contour<br/><i>Extensible mapping surfaces</i>"]
-        correct_but_unsafe["Correct but Unsafe<br/><i>CUDA safety audit</i>"]
-        cuverflo["CuVerFlo<br/><i>Verus proofs for Rust CUDA</i>"]
-        duodiscover["DuoDiscover<br/><i>Proxy-guided autonomous discovery</i>"]
-        enginetailor["EngineTailor<br/><i>Target-scoped inference engine evolution</i>"]
-        evolving_agent_teams["Evolving Agent Teams<br/><i>Supervisor-driven team evolution</i>"]
-        fact["FACT<br/><i>3-stage agentic</i>"]
-        flashvector["FlashVector<br/><i>Hierarchical serving-stack optimization</i>"]
-        fleetrsi["FleetRSI<br/><i>Disaggregated RSI scaling</i>"]
-        forge_megakernel["ForgeMegakernel<br/><i>Verified decode megakernel generation</i>"]
-        harness_engineering["Harness Engineering<br/><i>Evidence-backed harness and controller</i>"]
-        justgoal["JustGoal<br/><i>Goal-only kernel optimization baseline</i>"]
-        k_search["K-Search<br/><i>Co-evolving world model</i>"]
-        keet["KEET<br/><i>Profiling explanation</i>"]
-        kernel_contracts["Kernel Contracts<br/><i>Correctness specification</i>"]
-        kernelarc["KernelArc<br/><i>Multi-agent strategy coordination</i>"]
-        kernel_audit["KernelAudit<br/><i>Validator contract auditing</i>"]
-        kernelskill["KernelClaw<br/><i>Multi-agent dual memory</i>"]
-        kernelfoundry["KernelFoundry<br/><i>Hardware-aware evolution</i>"]
-        kernelfuser["KernelFuser<br/><i>Forward and backward graph fusion</i>"]
-        kernelopt["KernelOPT<br/><i>Dispatch-aware compiled-model optimization</i>"]
-        lark["LARK<br/><i>Lean-assisted kernel verification</i>"]
-        llm4llm["LLM4LLM<br/><i>Deployment-aware kernel optimization</i>"]
-        lightspeed["Lightspeed<br/><i>Paired timing for kernel search</i>"]
-        magos["MAGOS<br/><i>Joint graph and schedule search</i>"]
-        meako["MEAKO<br/><i>Expert ownership of kernel edits</i>"]
-        model2kernel["Model2Kernel<br/><i>Symbolic execution safety</i>"]
-        optiml["OptiML<br/><i>Two-stage synthesis</i>"]
-        proving_generated_kernels["Proving LLM-Generated GPU Kernels Correct and Safe<br/><i>Lean and VerCors verification</i>"]
-        qscientist["QScientist<br/><i>Agentic quantization-kernel co-design</i>"]
-        qimeng_kernelagent["QiMeng-KernelAgent<br/><i>Feedback-action loop kernel agent</i>"]
-        rsi_kernel["RSI-Kernel<br/><i>Learning reusable search policies</i>"]
-        rsinfer["RSInfer<br/><i>Transactional serving-engine hot-reload</i>"]
-        seis["SEIS<br/><i>Agentic inference-engine self-evolution</i>"]
-        sks["SKS<br/><i>Budgeted search with backup kernels</i>"]
-        solar["SOLAR<br/><i>SOL performance analysis</i>"]
-        stitchcuda["StitchCUDA<br/><i>Multi-agent + RL</i>"]
-        tensorlean["TensorLean<br/><i>Production-kernel formal verification</i>"]
-        together_compiler["Together Compiler<br/><i>Continual agentic inference compilation</i>"]
-        trainium_agent_memory["Trainium Agent Memory<br/><i>Memory and time to verified kernels</i>"]
-        veritile["VeriTile<br/><i>Lean proofs for Triton kernels</i>"]
-        warpline["Warpline<br/><i>Binary-level warp tracing</i>"]
-        weaveprofiler["WeaveProfiler<br/><i>Automated intra-kernel profiling</i>"]
-        xe_forge["Xe-Forge<br/><i>Intel GPU multi-stage</i>"]
-        davinci_kernel["daVinci-kernel<br/><i>Co-evolving skill library</i>"]
-        musmith["μSmith<br/><i>Specialized serving-engine factory</i>"]
-        cuda_llm ~~~ ai_cuda_engineer ~~~ accelopt ~~~ astra ~~~ cudaforge ~~~ evoengineer ~~~ geak ~~~ gpu_kernel_scientist ~~~ kernelband ~~~ minimal_exec_kernel ~~~ robust_kbench ~~~ stark ~~~ swizzleperf ~~~ tritonforge ~~~ cupilot ~~~ ai_as_compiler ~~~ artisan ~~~ adaexplore ~~~ ask_dont_equip ~~~ atrex_kernel_agent ~~~ autokernel ~~~ automegakernel ~~~ argus ~~~ cuco ~~~ compoundingkernel ~~~ zomboss ~~~ correct_but_unsafe ~~~ cuverflo ~~~ duodiscover ~~~ enginetailor ~~~ evolving_agent_teams ~~~ fact ~~~ flashvector ~~~ fleetrsi ~~~ forge_megakernel ~~~ harness_engineering ~~~ justgoal ~~~ k_search ~~~ keet ~~~ kernel_contracts ~~~ kernelarc ~~~ kernel_audit ~~~ kernelskill ~~~ kernelfoundry ~~~ kernelfuser ~~~ kernelopt ~~~ lark ~~~ llm4llm ~~~ lightspeed ~~~ magos ~~~ meako ~~~ model2kernel ~~~ optiml ~~~ proving_generated_kernels ~~~ qscientist ~~~ qimeng_kernelagent ~~~ rsi_kernel ~~~ rsinfer ~~~ seis ~~~ sks ~~~ solar ~~~ stitchcuda ~~~ tensorlean ~~~ together_compiler ~~~ trainium_agent_memory ~~~ veritile ~~~ warpline ~~~ weaveprofiler ~~~ xe_forge ~~~ davinci_kernel ~~~ musmith
-    end
-    subgraph datasets["Data Assets"]
-        direction TB
-        flaggems["FlagGems<br/><i>Triton kernel library</i>"]
-        stack_v2_hpc["Stack v2 HPC<br/><i>Code corpus</i>"]
-        ai_cuda_archive["AI-CUDA Archive<br/><i>Engineer trajectories</i>"]
-        flashinfer["FlashInfer<br/><i>Inference kernels</i>"]
-        kb_samples["KB-samples<br/><i>Benchmark samples</i>"]
-        kernelbook["KernelBook<br/><i>PyTorch→Triton pairs</i>"]
-        amd_kernel_vault["AMDKernelVault<br/><i>Execution-verified AMD kernel corpus</i>"]
-        liger_kernel["Liger-Kernel<br/><i>Kernel library</i>"]
-        flaggems ~~~ stack_v2_hpc ~~~ ai_cuda_archive ~~~ flashinfer ~~~ kb_samples ~~~ kernelbook ~~~ amd_kernel_vault ~~~ liger_kernel
-    end
-    subgraph benchmarks["Evaluation"]
-        direction TB
-        pareval["ParEval<br/><i>Parallel code eval</i>"]
-        backendbench["BackendBench<br/><i>Backend generalization</i>"]
-        computeeval["ComputeEval<br/><i>CUDA LLM eval</i>"]
-        equibench["EquiBench<br/><i>Equivalence checking</i>"]
-        gpuflopbench["GPUFLOPBench<br/><i>FLOP reasoning</i>"]
-        hecbench["HeCBench<br/><i>Heterogeneous suite</i>"]
-        kernelbench["KernelBench<br/><i>Correctness + speedup</i>"]
-        multikernelbench["MultiKernelBench<br/><i>Multi-backend</i>"]
-        npueval["NPUEval<br/><i>NPU kernel eval</i>"]
-        tritonbench["TritonBench<br/><i>Triton operators</i>"]
-        ascendarena["AscendArena<br/><i>Per-case regression limits</i>"]
-        ascendgym["AscendGYM<br/><i>Ascend NPU kernel optimization</i>"]
-        beyond_speedups["Beyond Speedups<br/><i>Correctness and shape coverage</i>"]
-        cann_bench_2["CANN Bench 2<br/><i>Hardware-aware NPU scoring</i>"]
-        cudabench["CUDABench<br/><i>Text-to-CUDA</i>"]
-        contract_grade_verifier["Contract-Grade Verifier<br/><i>Adversarial correctness verification</i>"]
-        d2k_bench["D2K-Bench<br/><i>Design-guided kernel translation</i>"]
-        dragstrip["Dragstrip<br/><i>End-to-end GPU porting benchmarks</i>"]
-        fastkernels["FastKernels<br/><i>Production inference alignment</i>"]
-        flashinfer_bench["FlashInfer-Bench<br/><i>Inference virtuous cycle</i>"]
-        hp_agent_bench["HPCAgent-Bench<br/><i>Agent harness and skill benchmarking</i>"]
-        iso_bench["ISO-Bench<br/><i>Real-world inference optimization patches</i>"]
-        inferencebench["InferenceBench<br/><i>Open-ended inference-serving optimization</i>"]
-        infrathon["Infrathon<br/><i>Long-horizon AI infrastructure optimization</i>"]
-        kacobench["KACoBench<br/><i>Kernel-algorithm co-optimization</i>"]
-        kernelbench_verified["KernelBench-Verified<br/><i>Robust KernelBench evaluation</i>"]
-        kernelbenchx["KernelBenchX<br/><i>Failure analysis</i>"]
-        kernelcraft["KernelCraft<br/><i>Emerging hardware</i>"]
-        kernelgenbench["KernelGenBench<br/><i>Multi-source and multi-chip evaluation</i>"]
-        kernelrank["KernelRank<br/><i>Cross-platform kernel optimization</i>"]
-        lmsysdojo["LMSysDojo<br/><i>Replaying serving optimization patches</i>"]
-        metakernelbench["MetaKernelBench<br/><i>Kernel knowledge transfer</i>"]
-        ptxbench["PTXBench<br/><i>Architecture-specific PTX evaluation and adaptation</i>"]
-        pallasbench["PallasBench<br/><i>Expert TPU kernels as baselines</i>"]
-        rsi_inference_bench["RSI-Inference Bench<br/><i>Long-horizon self-improving inference systems</i>"]
-        rooflinebench["RooflineBench<br/><i>Roofline analysis</i>"]
-        sol_execbench["SOL-ExecBench<br/><i>Speed-of-light</i>"]
-        swe_kernel_bench["SWE-KERNEL-BENCH<br/><i>Merged GPU optimization patches</i>"]
-        swe_serve["SWE-Serve<br/><i>Production inference-engineering evaluation</i>"]
-        siliconbench["SiliconBench<br/><i>Unified-memory LLM serving evaluation</i>"]
-        the_price_of_control["The Price of Control<br/><i>Profiling across GPU languages</i>"]
-        vitakernels["VitaKernels<br/><i>Kernels from scientific AI models</i>"]
-        pareval ~~~ backendbench ~~~ computeeval ~~~ equibench ~~~ gpuflopbench ~~~ hecbench ~~~ kernelbench ~~~ multikernelbench ~~~ npueval ~~~ tritonbench ~~~ ascendarena ~~~ ascendgym ~~~ beyond_speedups ~~~ cann_bench_2 ~~~ cudabench ~~~ contract_grade_verifier ~~~ d2k_bench ~~~ dragstrip ~~~ fastkernels ~~~ flashinfer_bench ~~~ hp_agent_bench ~~~ iso_bench ~~~ inferencebench ~~~ infrathon ~~~ kacobench ~~~ kernelbench_verified ~~~ kernelbenchx ~~~ kernelcraft ~~~ kernelgenbench ~~~ kernelrank ~~~ lmsysdojo ~~~ metakernelbench ~~~ ptxbench ~~~ pallasbench ~~~ rsi_inference_bench ~~~ rooflinebench ~~~ sol_execbench ~~~ swe_kernel_bench ~~~ swe_serve ~~~ siliconbench ~~~ the_price_of_control ~~~ vitakernels
-    end
-    subgraph systems___platforms["Integrated Systems"]
-        direction TB
-        kforge["KForge<br/><i>Cross-platform synthesis</i>"]
-        kernelevolve["KernelEvolve<br/><i>Evolutionary system</i>"]
-        kernelfalcon["KernelFalcon<br/><i>Deep agents</i>"]
-        acemd_engine["ACEMD Engine<br/><i>Molecular dynamics on GPUs</i>"]
-        ako4all["AKO4ALL<br/><i>Agentic optimization</i>"]
-        ammo["AMMO<br/><i>Kernel integration in vLLM</i>"]
-        assay["Assay<br/><i>Throughput and model quality</i>"]
-        auto_kforge["Auto-KForge<br/><i>Hardware-specific skills for kernel generation</i>"]
-        autokernel_tpu["AutoKernel (TPU)<br/><i>Fusion across HLO boundaries</i>"]
-        kcert["KCert<br/><i>Verified GPU-kernel compilation</i>"]
-        kda["KDA<br/><i>Kernel workflows for LLM serving</i>"]
-        kernelmem["KernelMem<br/><i>Memory + multi-agent</i>"]
-        kernelowl["KernelOwl<br/><i>Self-evolving platform</i>"]
-        redrsi_serve["RedRSI-Serve<br/><i>Serving optimization across accelerators</i>"]
-        kforge ~~~ kernelevolve ~~~ kernelfalcon ~~~ acemd_engine ~~~ ako4all ~~~ ammo ~~~ assay ~~~ auto_kforge ~~~ autokernel_tpu ~~~ kcert ~~~ kda ~~~ kernelmem ~~~ kernelowl ~~~ redrsi_serve
-    end
-```
+<a href="llm_kernel_agent_landscape/figures/landscape_swimlanes_category_map.en.svg">
+  <picture>
+    <source media="(max-width: 640px)" srcset="llm_kernel_agent_landscape/figures/landscape_swimlanes_category_map_compact.en.svg">
+    <img src="llm_kernel_agent_landscape/figures/landscape_swimlanes_category_map.en.svg" alt="Projects with their technical descriptions grouped by research area" width="100%">
+  </picture>
+</a>
 
 <!-- LANDSCAPE-CATEGORY-MAP:END -->
 
@@ -506,7 +113,7 @@ flowchart TB
 <details>
 <summary><b>Map maintenance</b></summary>
 
-Edit the YAML files in [`llm_kernel_agent_landscape/`](llm_kernel_agent_landscape/) and run the command below to rebuild the swimlanes and Mermaid diagrams in both READMEs.
+Edit the YAML files in [`llm_kernel_agent_landscape/`](llm_kernel_agent_landscape/) and run the command below to rebuild the three swimlane diagrams in both READMEs.
 
 ```bash
 cd llm_kernel_agent_landscape && make all   # validate + render + sync README

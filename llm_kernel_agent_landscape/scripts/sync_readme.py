@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Inject the swimlane map and Mermaid blocks into README.md and README.zh-CN.md.
+"""Inject all three generated swimlane diagrams into README.md and README.zh-CN.md.
 
 Usage:
     python scripts/sync_readme.py
@@ -19,22 +19,19 @@ sys.path.insert(0, str(ROOT / "scripts"))
 from mermaid_lib import load_landscape_data  # noqa: E402
 
 
-def swimlane_picture(locale: str, strings: dict) -> str:
-    base = f"{ROOT.name}/figures/landscape_swimlanes"
+def swimlane_picture(view: str, locale: str, alt: str) -> str:
+    base = f"{ROOT.name}/figures/landscape_swimlanes_{view}"
     full = f"{base}.{locale}.svg"
+    compact = f"{base}_compact.{locale}.svg"
+    for image in (full, compact):
+        if not (ROOT.parent / image).is_file():
+            raise FileNotFoundError(f"Run make swimlanes to generate {image}")
     return f"""<a href="{full}">
   <picture>
-    <source media="(max-width: 640px)" srcset="{base}_compact.{locale}.svg">
-    <img src="{full}" alt="{escape(strings['swimlane_alt'])}" width="100%">
+    <source media="(max-width: 640px)" srcset="{compact}">
+    <img src="{full}" alt="{escape(alt)}" width="100%">
   </picture>
-</a>
-
-{strings['swimlane_caption']} [{strings['swimlane_link']}]({full})"""
-
-
-def wrap_mermaid(content: str) -> str:
-    body = content.rstrip("\n")
-    return f"```mermaid\n{body}\n```"
+</a>"""
 
 
 def replace_between(text: str, begin: str, end: str, replacement: str) -> str:
@@ -44,33 +41,6 @@ def replace_between(text: str, begin: str, end: str, replacement: str) -> str:
         raise ValueError(f"Markers not found or out of order: {begin!r} ... {end!r}")
     stop += len(end)
     return text[:start] + begin + "\n\n" + replacement + "\n\n" + end + text[stop:]
-
-
-def sync_mermaid_blocks(text: str, locale: str, markers: dict[str, dict[str, str]]) -> str:
-    figures = ROOT / "figures"
-    report = (figures / f"landscape_timeline_report.{locale}.mmd").read_text(encoding="utf-8")
-    full = (figures / f"landscape_timeline_full.{locale}.mmd").read_text(encoding="utf-8")
-    category = (figures / f"landscape_category_map.{locale}.mmd").read_text(encoding="utf-8")
-
-    text = replace_between(
-        text,
-        markers["report_timeline"]["begin"],
-        markers["report_timeline"]["end"],
-        wrap_mermaid(report),
-    )
-    text = replace_between(
-        text,
-        markers["full_timeline"]["begin"],
-        markers["full_timeline"]["end"],
-        wrap_mermaid(full),
-    )
-    text = replace_between(
-        text,
-        markers["category_map"]["begin"],
-        markers["category_map"]["end"],
-        wrap_mermaid(category),
-    )
-    return text
 
 
 def main() -> int:
@@ -86,11 +56,9 @@ def main() -> int:
             print(f"Skip missing {readme_path}")
             continue
         text = readme_path.read_text(encoding="utf-8")
-        text = replace_between(
-            text, markers["swimlanes"]["begin"], markers["swimlanes"]["end"],
-            swimlane_picture(locale, locales[locale]),
-        )
-        text = sync_mermaid_blocks(text, locale, markers)
+        for view, marker in markers.items():
+            picture = swimlane_picture(view, locale, locales[locale]["map_alt"][view])
+            text = replace_between(text, marker["begin"], marker["end"], picture)
         readme_path.write_text(text, encoding="utf-8")
         print(f"Updated {readme_path} ({key})")
 

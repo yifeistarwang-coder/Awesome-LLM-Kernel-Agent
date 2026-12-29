@@ -1,0 +1,793 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="520" height="4661" viewBox="0 0 520 4661" role="img" lang="zh" aria-labelledby="title">
+<title id="title">LLM Kernel Agent 完整时间线（全部 curated entries）</title>
+<rect width="520" height="4661" fill="white"/>
+<g font-family="Arial, Helvetica, PingFang SC, Microsoft YaHei, sans-serif">
+<g aria-label="模型 / 后训练">
+<rect x="0" y="0" width="520" height="52" fill="#f3f6fa"/><path d="M0 0H520" stroke="#ccd6e2" stroke-width="1.5"/>
+<g data-date="2025-06">
+<circle cx="24" cy="80" r="5" fill="#416fa7"/><path d="M123 80H246m-6 -5 6 5-6 5" fill="none" stroke="#b9c9dc" stroke-width="1.7" stroke-linejoin="round"/>
+<text x="38" y="86" font-size="18" fill="#365f91" font-weight="650">2025-06</text>
+<g aria-label="Kevin">
+<text x="24" y="115" font-size="19" fill="#1f2937" font-weight="500">Kevin</text>
+</g>
+<g aria-label="KernelLLM">
+<text x="24" y="141" font-size="19" fill="#1f2937" font-weight="500">KernelLLM</text>
+</g>
+</g>
+<g data-date="2025-07">
+<circle cx="274" cy="80" r="5" fill="#416fa7"/><path d="M373 80H496" fill="none" stroke="#b9c9dc" stroke-width="1.7" stroke-linejoin="round"/>
+<text x="288" y="86" font-size="18" fill="#365f91" font-weight="650">2025-07</text>
+<g aria-label="AutoTriton">
+<text x="274" y="115" font-size="19" fill="#1f2937" font-weight="500">AutoTriton</text>
+</g>
+<g aria-label="CUDA-L1">
+<text x="274" y="141" font-size="19" fill="#1f2937" font-weight="500">CUDA-L1</text>
+</g>
+</g>
+<g data-date="2025-08">
+<circle cx="24" cy="175" r="5" fill="#416fa7"/><path d="M123 175H246m-6 -5 6 5-6 5" fill="none" stroke="#b9c9dc" stroke-width="1.7" stroke-linejoin="round"/>
+<text x="38" y="181" font-size="18" fill="#365f91" font-weight="650">2025-08</text>
+<g aria-label="CudaLLM">
+<text x="24" y="210" font-size="19" fill="#1f2937" font-weight="500">CudaLLM</text>
+</g>
+</g>
+<g data-date="2025-09">
+<circle cx="274" cy="175" r="5" fill="#416fa7"/><path d="M373 175H496" fill="none" stroke="#b9c9dc" stroke-width="1.7" stroke-linejoin="round"/>
+<text x="288" y="181" font-size="18" fill="#365f91" font-weight="650">2025-09</text>
+<g aria-label="Sparse CUDA">
+<text x="274" y="210" font-size="19" fill="#1f2937" font-weight="500">Sparse CUDA</text>
+</g>
+</g>
+<g data-date="2025-10">
+<circle cx="24" cy="244" r="5" fill="#416fa7"/><path d="M123 244H246m-6 -5 6 5-6 5" fill="none" stroke="#b9c9dc" stroke-width="1.7" stroke-linejoin="round"/>
+<text x="38" y="250" font-size="18" fill="#365f91" font-weight="650">2025-10</text>
+<g aria-label="TritonRL">
+<text x="24" y="279" font-size="19" fill="#1f2937" font-weight="500">TritonRL</text>
+</g>
+<g aria-label="ConCuR">
+<text x="24" y="305" font-size="19" fill="#1f2937" font-weight="500">ConCuR</text>
+</g>
+<g aria-label="Transfer CUDA">
+<text x="24" y="331" font-size="19" fill="#1f2937" font-weight="500">Transfer CUDA</text>
+</g>
+</g>
+<g data-date="2025-11">
+<circle cx="274" cy="244" r="5" fill="#416fa7"/><path d="M373 244H496" fill="none" stroke="#b9c9dc" stroke-width="1.7" stroke-linejoin="round"/>
+<text x="288" y="250" font-size="18" fill="#365f91" font-weight="650">2025-11</text>
+<g aria-label="QiMeng-Kernel">
+<text x="274" y="279" font-size="19" fill="#1f2937" font-weight="500">QiMeng-Kernel</text>
+</g>
+</g>
+<g data-date="2025-12">
+<circle cx="24" cy="365" r="5" fill="#416fa7"/><path d="M123 365H246m-6 -5 6 5-6 5" fill="none" stroke="#b9c9dc" stroke-width="1.7" stroke-linejoin="round"/>
+<text x="38" y="371" font-size="18" fill="#365f91" font-weight="650">2025-12</text>
+<g aria-label="CUDA-L2">
+<text x="24" y="400" font-size="19" fill="#1f2937" font-weight="500">CUDA-L2</text>
+</g>
+</g>
+<g data-date="2026-01">
+<circle cx="274" cy="365" r="5" fill="#416fa7"/><path d="M373 365H496" fill="none" stroke="#b9c9dc" stroke-width="1.7" stroke-linejoin="round"/>
+<text x="288" y="371" font-size="18" fill="#365f91" font-weight="650">2026-01</text>
+<g aria-label="MaxCode">
+<text x="274" y="400" font-size="19" fill="#1f2937" font-weight="500">MaxCode</text>
+</g>
+<g aria-label="AscendKernelGen">
+<text x="274" y="426" font-size="19" fill="#1f2937" font-weight="500">AscendKernelGen</text>
+</g>
+<g aria-label="AscendCraft">
+<text x="274" y="452" font-size="19" fill="#1f2937" font-weight="500">AscendCraft</text>
+</g>
+</g>
+<g data-date="2026-02">
+<circle cx="24" cy="486" r="5" fill="#416fa7"/><path d="M123 486H246m-6 -5 6 5-6 5" fill="none" stroke="#b9c9dc" stroke-width="1.7" stroke-linejoin="round"/>
+<text x="38" y="492" font-size="18" fill="#365f91" font-weight="650">2026-02</text>
+<g aria-label="CUDA Agent">
+<text x="24" y="521" font-size="19" fill="#1f2937" font-weight="500">CUDA Agent</text>
+</g>
+<g aria-label="Dr. Kernel">
+<text x="24" y="547" font-size="19" fill="#1f2937" font-weight="500">Dr. Kernel</text>
+</g>
+</g>
+<g data-date="2026-03">
+<circle cx="274" cy="486" r="5" fill="#416fa7"/><path d="M373 486H496" fill="none" stroke="#b9c9dc" stroke-width="1.7" stroke-linejoin="round"/>
+<text x="288" y="492" font-size="18" fill="#365f91" font-weight="650">2026-03</text>
+<g aria-label="InCoder-32B">
+<text x="274" y="521" font-size="19" fill="#1f2937" font-weight="500">InCoder-32B</text>
+</g>
+<g aria-label="DRTriton">
+<text x="274" y="547" font-size="19" fill="#1f2937" font-weight="500">DRTriton</text>
+</g>
+</g>
+<g data-date="2026-04">
+<circle cx="24" cy="581" r="5" fill="#416fa7"/><path d="M123 581H246m-6 -5 6 5-6 5" fill="none" stroke="#b9c9dc" stroke-width="1.7" stroke-linejoin="round"/>
+<text x="38" y="587" font-size="18" fill="#365f91" font-weight="650">2026-04</text>
+<g aria-label="CuTeGen">
+<text x="24" y="616" font-size="19" fill="#1f2937" font-weight="500">CuTeGen</text>
+</g>
+</g>
+<g data-date="2026-06">
+<circle cx="274" cy="581" r="5" fill="#416fa7"/><path d="M373 581H496" fill="none" stroke="#b9c9dc" stroke-width="1.7" stroke-linejoin="round"/>
+<text x="288" y="587" font-size="18" fill="#365f91" font-weight="650">2026-06</text>
+<g aria-label="MusaCoder">
+<text x="274" y="616" font-size="19" fill="#1f2937" font-weight="500">MusaCoder</text>
+</g>
+</g>
+<g data-date="2026-08">
+<circle cx="24" cy="650" r="5" fill="#416fa7"/><path d="M123 650H246m-6 -5 6 5-6 5" fill="none" stroke="#b9c9dc" stroke-width="1.7" stroke-linejoin="round"/>
+<text x="38" y="656" font-size="18" fill="#365f91" font-weight="650">2026-08</text>
+<g aria-label="CUDA-Harness">
+<text x="24" y="685" font-size="19" fill="#1f2937" font-weight="500">CUDA-Harness</text>
+</g>
+<g aria-label="AsmEvo">
+<text x="24" y="711" font-size="19" fill="#1f2937" font-weight="500">AsmEvo</text>
+</g>
+<g aria-label="CAKE">
+<text x="24" y="737" font-size="19" fill="#1f2937" font-weight="500">CAKE</text>
+</g>
+</g>
+<g data-date="2026-09">
+<circle cx="274" cy="650" r="5" fill="#416fa7"/><path d="M373 650H496" fill="none" stroke="#b9c9dc" stroke-width="1.7" stroke-linejoin="round"/>
+<text x="288" y="656" font-size="18" fill="#365f91" font-weight="650">2026-09</text>
+<g aria-label="MaxKernel">
+<text x="274" y="685" font-size="19" fill="#1f2937" font-weight="500">MaxKernel</text>
+</g>
+</g>
+<g data-date="2026-12">
+<circle cx="24" cy="771" r="5" fill="#416fa7"/><path d="M123 771H496" fill="none" stroke="#b9c9dc" stroke-width="1.7" stroke-linejoin="round"/>
+<text x="38" y="777" font-size="18" fill="#365f91" font-weight="650">2026-12</text>
+<g aria-label="AscendLLM">
+<text x="24" y="806" font-size="19" fill="#1f2937" font-weight="500">AscendLLM</text>
+</g>
+</g>
+<path d="M2 9l14-7 14 7-14 7z M2 16l14 7 14-7 M2 23l14 7 14-7" transform="translate(18 13) scale(.8)" fill="none" stroke="#486887" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="56" y="34" font-size="21" fill="#1b314b" font-weight="650">模型 / 后训练</text>
+</g>
+<g aria-label="智能体工作流">
+<rect x="0" y="830" width="520" height="52" fill="#f3f6fa"/><path d="M0 830H520" stroke="#ccd6e2" stroke-width="1.5"/>
+<g data-date="2025-02">
+<circle cx="24" cy="910" r="5" fill="#416fa7"/><path d="M123 910H246m-6 -5 6 5-6 5" fill="none" stroke="#b9c9dc" stroke-width="1.7" stroke-linejoin="round"/>
+<text x="38" y="916" font-size="18" fill="#365f91" font-weight="650">2025-02</text>
+<g aria-label="AI CUDA Engineer">
+<text x="24" y="945" font-size="19" fill="#1f2937" font-weight="500">AI CUDA Engineer</text>
+</g>
+</g>
+<g data-date="2025-06">
+<circle cx="274" cy="910" r="5" fill="#416fa7"/><path d="M373 910H496" fill="none" stroke="#b9c9dc" stroke-width="1.7" stroke-linejoin="round"/>
+<text x="288" y="916" font-size="18" fill="#365f91" font-weight="650">2025-06</text>
+<g aria-label="CUDA-LLM">
+<text x="274" y="945" font-size="19" fill="#1f2937" font-weight="500">CUDA-LLM</text>
+</g>
+<g aria-label="GPU Kernel Scientist">
+<text x="274" y="971" font-size="19" fill="#1f2937" font-weight="500">GPU Kernel Scientist</text>
+</g>
+</g>
+<g data-date="2025-07">
+<circle cx="24" cy="1005" r="5" fill="#416fa7"/><path d="M123 1005H246m-6 -5 6 5-6 5" fill="none" stroke="#b9c9dc" stroke-width="1.7" stroke-linejoin="round"/>
+<text x="38" y="1011" font-size="18" fill="#365f91" font-weight="650">2025-07</text>
+<g aria-label="GEAK">
+<text x="24" y="1040" font-size="19" fill="#1f2937" font-weight="500">GEAK</text>
+</g>
+</g>
+<g data-date="2025-08">
+<circle cx="274" cy="1005" r="5" fill="#416fa7"/><path d="M373 1005H496" fill="none" stroke="#b9c9dc" stroke-width="1.7" stroke-linejoin="round"/>
+<text x="288" y="1011" font-size="18" fill="#365f91" font-weight="650">2025-08</text>
+<g aria-label="SwizzlePerf">
+<text x="274" y="1040" font-size="19" fill="#1f2937" font-weight="500">SwizzlePerf</text>
+</g>
+</g>
+<g data-date="2025-09">
+<circle cx="24" cy="1074" r="5" fill="#416fa7"/><path d="M123 1074H246m-6 -5 6 5-6 5" fill="none" stroke="#b9c9dc" stroke-width="1.7" stroke-linejoin="round"/>
+<text x="38" y="1080" font-size="18" fill="#365f91" font-weight="650">2025-09</text>
+<g aria-label="Astra">
+<text x="24" y="1109" font-size="19" fill="#1f2937" font-weight="500">Astra</text>
+</g>
+<g aria-label="Robust-KBench">
+<text x="24" y="1135" font-size="19" fill="#1f2937" font-weight="500">Robust-KBench</text>
+</g>
+</g>
+<g data-date="2025-10">
+<circle cx="274" cy="1074" r="5" fill="#416fa7"/><path d="M373 1074H496" fill="none" stroke="#b9c9dc" stroke-width="1.7" stroke-linejoin="round"/>
+<text x="288" y="1080" font-size="18" fill="#365f91" font-weight="650">2025-10</text>
+<g aria-label="STARK">
+<text x="274" y="1109" font-size="19" fill="#1f2937" font-weight="500">STARK</text>
+</g>
+<g aria-label="EvoEngineer">
+<text x="274" y="1135" font-size="19" fill="#1f2937" font-weight="500">EvoEngineer</text>
+</g>
+</g>
+<g data-date="2025-11">
+<circle cx="24" cy="1169" r="5" fill="#416fa7"/><path d="M123 1169H246m-6 -5 6 5-6 5" fill="none" stroke="#b9c9dc" stroke-width="1.7" stroke-linejoin="round"/>
+<text x="38" y="1175" font-size="18" fill="#365f91" font-weight="650">2025-11</text>
+<g aria-label="CudaForge">
+<text x="24" y="1204" font-size="19" fill="#1f2937" font-weight="500">CudaForge</text>
+</g>
+<g aria-label="AccelOpt">
+<text x="24" y="1230" font-size="19" fill="#1f2937" font-weight="500">AccelOpt</text>
+</g>
+<g aria-label="KernelBand">
+<text x="24" y="1256" font-size="19" fill="#1f2937" font-weight="500">KernelBand</text>
+</g>
+</g>
+<g data-date="2025-12">
+<circle cx="274" cy="1169" r="5" fill="#416fa7"/><path d="M373 1169H496" fill="none" stroke="#b9c9dc" stroke-width="1.7" stroke-linejoin="round"/>
+<text x="288" y="1175" font-size="18" fill="#365f91" font-weight="650">2025-12</text>
+<g aria-label="TritonForge">
+<text x="274" y="1204" font-size="19" fill="#1f2937" font-weight="500">TritonForge</text>
+</g>
+<g aria-label="cuPilot">
+<text x="274" y="1230" font-size="19" fill="#1f2937" font-weight="500">cuPilot</text>
+</g>
+<g aria-label="MinExec Kernel">
+<text x="274" y="1256" font-size="19" fill="#1f2937" font-weight="500">MinExec Kernel</text>
+</g>
+</g>
+<g data-date="2026-02">
+<circle cx="24" cy="1290" r="5" fill="#416fa7"/><path d="M123 1290H496" fill="none" stroke="#b9c9dc" stroke-width="1.7" stroke-linejoin="round"/>
+<text x="38" y="1296" font-size="18" fill="#365f91" font-weight="650">2026-02</text>
+<g aria-label="K-Search">
+<text x="24" y="1325" font-size="19" fill="#1f2937" font-weight="500">K-Search</text>
+</g>
+<g aria-label="OptiML">
+<text x="24" y="1351" font-size="19" fill="#1f2937" font-weight="500">OptiML</text>
+</g>
+</g>
+<g data-date="2026-03">
+<circle cx="24" cy="1385" r="5" fill="#416fa7"/><path d="M123 1385H496" fill="none" stroke="#b9c9dc" stroke-width="1.7" stroke-linejoin="round"/>
+<text x="38" y="1391" font-size="18" fill="#365f91" font-weight="650">2026-03</text>
+<g aria-label="KernelClaw">
+<text x="24" y="1420" font-size="19" fill="#1f2937" font-weight="500">KernelClaw</text>
+</g>
+<g aria-label="StitchCUDA">
+<text x="274" y="1420" font-size="19" fill="#1f2937" font-weight="500">StitchCUDA</text>
+</g>
+<g aria-label="CUCo">
+<text x="24" y="1446" font-size="19" fill="#1f2937" font-weight="500">CUCo</text>
+</g>
+<g aria-label="AutoKernel">
+<text x="274" y="1446" font-size="19" fill="#1f2937" font-weight="500">AutoKernel</text>
+</g>
+<g aria-label="KernelFoundry">
+<text x="24" y="1472" font-size="19" fill="#1f2937" font-weight="500">KernelFoundry</text>
+</g>
+<g aria-label="Model2Kernel">
+<text x="274" y="1472" font-size="19" fill="#1f2937" font-weight="500">Model2Kernel</text>
+</g>
+</g>
+<g data-date="2026-04">
+<circle cx="24" cy="1506" r="5" fill="#416fa7"/><path d="M123 1506H246m-6 -5 6 5-6 5" fill="none" stroke="#b9c9dc" stroke-width="1.7" stroke-linejoin="round"/>
+<text x="38" y="1512" font-size="18" fill="#365f91" font-weight="650">2026-04</text>
+<g aria-label="FACT">
+<text x="24" y="1541" font-size="19" fill="#1f2937" font-weight="500">FACT</text>
+</g>
+<g aria-label="Ave">
+<text x="24" y="1567" font-size="19" fill="#1f2937" font-weight="500">Ave</text>
+</g>
+<g aria-label="AdaExplore">
+<text x="24" y="1593" font-size="19" fill="#1f2937" font-weight="500">AdaExplore</text>
+</g>
+<g aria-label="Kernel Contracts">
+<text x="24" y="1619" font-size="19" fill="#1f2937" font-weight="500">Kernel Contracts</text>
+</g>
+</g>
+<g data-date="2026-05">
+<circle cx="274" cy="1506" r="5" fill="#416fa7"/><path d="M373 1506H496" fill="none" stroke="#b9c9dc" stroke-width="1.7" stroke-linejoin="round"/>
+<text x="288" y="1512" font-size="18" fill="#365f91" font-weight="650">2026-05</text>
+<g aria-label="KEET">
+<text x="274" y="1541" font-size="19" fill="#1f2937" font-weight="500">KEET</text>
+</g>
+<g aria-label="Xe-Forge">
+<text x="274" y="1567" font-size="19" fill="#1f2937" font-weight="500">Xe-Forge</text>
+</g>
+</g>
+<g data-date="2026-06">
+<circle cx="24" cy="1653" r="5" fill="#416fa7"/><path d="M123 1653H246m-6 -5 6 5-6 5" fill="none" stroke="#b9c9dc" stroke-width="1.7" stroke-linejoin="round"/>
+<text x="38" y="1659" font-size="18" fill="#365f91" font-weight="650">2026-06</text>
+<g aria-label="AutoMegaKernel">
+<text x="24" y="1688" font-size="19" fill="#1f2937" font-weight="500">AutoMegaKernel</text>
+</g>
+<g aria-label="daVinci-kernel">
+<text x="24" y="1714" font-size="19" fill="#1f2937" font-weight="500">daVinci-kernel</text>
+</g>
+<g aria-label="SOLAR">
+<text x="24" y="1740" font-size="19" fill="#1f2937" font-weight="500">SOLAR</text>
+</g>
+</g>
+<g data-date="2026-07">
+<circle cx="274" cy="1653" r="5" fill="#416fa7"/><path d="M373 1653H496" fill="none" stroke="#b9c9dc" stroke-width="1.7" stroke-linejoin="round"/>
+<text x="288" y="1659" font-size="18" fill="#365f91" font-weight="650">2026-07</text>
+<g aria-label="Harness Engineering">
+<text x="274" y="1688" font-size="19" fill="#1f2937" font-weight="500">Harness Engineering</text>
+</g>
+<g aria-label="Atrex-Kernel-Agent">
+<text x="274" y="1714" font-size="19" fill="#1f2937" font-weight="500">Atrex-Kernel-Agent</text>
+</g>
+</g>
+<g data-date="2026-08">
+<circle cx="24" cy="1774" r="5" fill="#416fa7"/><path d="M123 1774H246m-6 -5 6 5-6 5" fill="none" stroke="#b9c9dc" stroke-width="1.7" stroke-linejoin="round"/>
+<text x="38" y="1780" font-size="18" fill="#365f91" font-weight="650">2026-08</text>
+<g aria-label="LLM4LLM">
+<text x="24" y="1809" font-size="19" fill="#1f2937" font-weight="500">LLM4LLM</text>
+</g>
+<g aria-label="Contour">
+<text x="24" y="1835" font-size="19" fill="#1f2937" font-weight="500">Contour</text>
+</g>
+<g aria-label="KernelArc">
+<text x="24" y="1861" font-size="19" fill="#1f2937" font-weight="500">KernelArc</text>
+</g>
+</g>
+<g data-date="2026-09">
+<circle cx="274" cy="1774" r="5" fill="#416fa7"/><path d="M373 1774H496" fill="none" stroke="#b9c9dc" stroke-width="1.7" stroke-linejoin="round"/>
+<text x="288" y="1780" font-size="18" fill="#365f91" font-weight="650">2026-09</text>
+<g aria-label="KernelOPT">
+<text x="274" y="1809" font-size="19" fill="#1f2937" font-weight="500">KernelOPT</text>
+</g>
+<g aria-label="FlashVector">
+<text x="274" y="1835" font-size="19" fill="#1f2937" font-weight="500">FlashVector</text>
+</g>
+<g aria-label="AI as a Compiler">
+<text x="274" y="1861" font-size="19" fill="#1f2937" font-weight="500">AI as a Compiler</text>
+</g>
+<g aria-label="ForgeMegakernel">
+<text x="274" y="1887" font-size="19" fill="#1f2937" font-weight="500">ForgeMegakernel</text>
+</g>
+</g>
+<g data-date="2026-10">
+<circle cx="24" cy="1921" r="5" fill="#416fa7"/><path d="M123 1921H496" fill="none" stroke="#b9c9dc" stroke-width="1.7" stroke-linejoin="round"/>
+<text x="38" y="1927" font-size="18" fill="#365f91" font-weight="650">2026-10</text>
+<g aria-label="JustGoal">
+<text x="24" y="1956" font-size="19" fill="#1f2937" font-weight="500">JustGoal</text>
+</g>
+<g aria-label="Evolving Agent Teams">
+<text x="274" y="1956" font-size="19" fill="#1f2937" font-weight="500">Evolving Agent Teams</text>
+</g>
+<g aria-label="SEIS">
+<text x="24" y="1982" font-size="19" fill="#1f2937" font-weight="500">SEIS</text>
+</g>
+<g aria-label="DuoDiscover">
+<text x="274" y="1982" font-size="19" fill="#1f2937" font-weight="500">DuoDiscover</text>
+</g>
+<g aria-label="Proving LLM-Generated GPU Kernels Correct and Safe">
+<text x="24" y="2008" font-size="19" fill="#1f2937" font-weight="500">Proving LLM-Generated</text>
+<text x="24" y="2032" font-size="19" fill="#1f2937" font-weight="500">GPU Kernels Correct and</text>
+<text x="24" y="2056" font-size="19" fill="#1f2937" font-weight="500">Safe</text>
+</g>
+</g>
+<g data-date="2026-11">
+<circle cx="24" cy="2090" r="5" fill="#416fa7"/><path d="M123 2090H496" fill="none" stroke="#b9c9dc" stroke-width="1.7" stroke-linejoin="round"/>
+<text x="38" y="2096" font-size="18" fill="#365f91" font-weight="650">2026-11</text>
+<g aria-label="Together Compiler">
+<text x="24" y="2125" font-size="19" fill="#1f2937" font-weight="500">Together Compiler</text>
+</g>
+<g aria-label="Warpline">
+<text x="274" y="2125" font-size="19" fill="#1f2937" font-weight="500">Warpline</text>
+</g>
+<g aria-label="Ask, Don&#x27;t Equip">
+<text x="24" y="2151" font-size="19" fill="#1f2937" font-weight="500">Ask, Don&#x27;t Equip</text>
+</g>
+<g aria-label="KernelAudit">
+<text x="274" y="2151" font-size="19" fill="#1f2937" font-weight="500">KernelAudit</text>
+</g>
+<g aria-label="LARK">
+<text x="24" y="2177" font-size="19" fill="#1f2937" font-weight="500">LARK</text>
+</g>
+<g aria-label="CompoundingKernel">
+<text x="274" y="2177" font-size="19" fill="#1f2937" font-weight="500">CompoundingKernel</text>
+</g>
+<g aria-label="EngineTailor">
+<text x="24" y="2203" font-size="19" fill="#1f2937" font-weight="500">EngineTailor</text>
+</g>
+</g>
+<g data-date="2026-12">
+<circle cx="24" cy="2237" r="5" fill="#416fa7"/><path d="M123 2237H496" fill="none" stroke="#b9c9dc" stroke-width="1.7" stroke-linejoin="round"/>
+<text x="38" y="2243" font-size="18" fill="#365f91" font-weight="650">2026-12</text>
+<g aria-label="WeaveProfiler">
+<text x="24" y="2272" font-size="19" fill="#1f2937" font-weight="500">WeaveProfiler</text>
+</g>
+<g aria-label="μSmith">
+<text x="274" y="2272" font-size="19" fill="#1f2937" font-weight="500">μSmith</text>
+</g>
+<g aria-label="Correct but Unsafe">
+<text x="24" y="2298" font-size="19" fill="#1f2937" font-weight="500">Correct but Unsafe</text>
+</g>
+<g aria-label="TensorLean">
+<text x="274" y="2298" font-size="19" fill="#1f2937" font-weight="500">TensorLean</text>
+</g>
+<g aria-label="RSInfer">
+<text x="24" y="2324" font-size="19" fill="#1f2937" font-weight="500">RSInfer</text>
+</g>
+<g aria-label="QScientist">
+<text x="274" y="2324" font-size="19" fill="#1f2937" font-weight="500">QScientist</text>
+</g>
+<g aria-label="FleetRSI">
+<text x="24" y="2350" font-size="19" fill="#1f2937" font-weight="500">FleetRSI</text>
+</g>
+<g aria-label="QiMeng-KernelAgent">
+<text x="274" y="2350" font-size="19" fill="#1f2937" font-weight="500">QiMeng-KernelAgent</text>
+</g>
+<g aria-label="Trainium Agent Memory">
+<text x="24" y="2376" font-size="19" fill="#1f2937" font-weight="500">Trainium Agent Memory</text>
+</g>
+<g aria-label="SKS">
+<text x="274" y="2376" font-size="19" fill="#1f2937" font-weight="500">SKS</text>
+</g>
+<g aria-label="KernelFuser">
+<text x="24" y="2402" font-size="19" fill="#1f2937" font-weight="500">KernelFuser</text>
+</g>
+<g aria-label="MEAKO">
+<text x="274" y="2402" font-size="19" fill="#1f2937" font-weight="500">MEAKO</text>
+</g>
+<g aria-label="VeriTile">
+<text x="24" y="2428" font-size="19" fill="#1f2937" font-weight="500">VeriTile</text>
+</g>
+<g aria-label="CuVerFlo">
+<text x="274" y="2428" font-size="19" fill="#1f2937" font-weight="500">CuVerFlo</text>
+</g>
+<g aria-label="RSI-Kernel">
+<text x="24" y="2454" font-size="19" fill="#1f2937" font-weight="500">RSI-Kernel</text>
+</g>
+<g aria-label="ARTISAN">
+<text x="274" y="2454" font-size="19" fill="#1f2937" font-weight="500">ARTISAN</text>
+</g>
+<g aria-label="MAGOS">
+<text x="24" y="2480" font-size="19" fill="#1f2937" font-weight="500">MAGOS</text>
+</g>
+<g aria-label="Lightspeed">
+<text x="274" y="2480" font-size="19" fill="#1f2937" font-weight="500">Lightspeed</text>
+</g>
+</g>
+<path d="M5 3h8v8H5z M19 21h8v8h-8z M5 21h8v8H5z M9 11v10 M9 14h10q4 0 4 4v3" transform="translate(18 843) scale(.8)" fill="none" stroke="#486887" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="56" y="864" font-size="21" fill="#1b314b" font-weight="650">智能体工作流</text>
+</g>
+<g aria-label="数据资产">
+<rect x="0" y="2504" width="520" height="52" fill="#f3f6fa"/><path d="M0 2504H520" stroke="#ccd6e2" stroke-width="1.5"/>
+<g data-date="2024-06">
+<circle cx="24" cy="2584" r="5" fill="#416fa7"/><path d="M123 2584H246m-6 -5 6 5-6 5" fill="none" stroke="#b9c9dc" stroke-width="1.7" stroke-linejoin="round"/>
+<text x="38" y="2590" font-size="18" fill="#365f91" font-weight="650">2024-06</text>
+<g aria-label="Stack v2 HPC">
+<text x="24" y="2619" font-size="19" fill="#1f2937" font-weight="500">Stack v2 HPC</text>
+</g>
+<g aria-label="FlagGems">
+<text x="24" y="2645" font-size="19" fill="#1f2937" font-weight="500">FlagGems</text>
+</g>
+</g>
+<g data-date="2025-02">
+<circle cx="274" cy="2584" r="5" fill="#416fa7"/><path d="M373 2584H496" fill="none" stroke="#b9c9dc" stroke-width="1.7" stroke-linejoin="round"/>
+<text x="288" y="2590" font-size="18" fill="#365f91" font-weight="650">2025-02</text>
+<g aria-label="AI-CUDA Archive">
+<text x="274" y="2619" font-size="19" fill="#1f2937" font-weight="500">AI-CUDA Archive</text>
+</g>
+</g>
+<g data-date="2025-05">
+<circle cx="24" cy="2679" r="5" fill="#416fa7"/><path d="M123 2679H246m-6 -5 6 5-6 5" fill="none" stroke="#b9c9dc" stroke-width="1.7" stroke-linejoin="round"/>
+<text x="38" y="2685" font-size="18" fill="#365f91" font-weight="650">2025-05</text>
+<g aria-label="KernelBook">
+<text x="24" y="2714" font-size="19" fill="#1f2937" font-weight="500">KernelBook</text>
+</g>
+</g>
+<g data-date="2025-06">
+<circle cx="274" cy="2679" r="5" fill="#416fa7"/><path d="M373 2679H496" fill="none" stroke="#b9c9dc" stroke-width="1.7" stroke-linejoin="round"/>
+<text x="288" y="2685" font-size="18" fill="#365f91" font-weight="650">2025-06</text>
+<g aria-label="FlashInfer">
+<text x="274" y="2714" font-size="19" fill="#1f2937" font-weight="500">FlashInfer</text>
+</g>
+</g>
+<g data-date="2025-09">
+<circle cx="24" cy="2748" r="5" fill="#416fa7"/><path d="M123 2748H246m-6 -5 6 5-6 5" fill="none" stroke="#b9c9dc" stroke-width="1.7" stroke-linejoin="round"/>
+<text x="38" y="2754" font-size="18" fill="#365f91" font-weight="650">2025-09</text>
+<g aria-label="KB-samples">
+<text x="24" y="2783" font-size="19" fill="#1f2937" font-weight="500">KB-samples</text>
+</g>
+</g>
+<g data-date="2026-01">
+<circle cx="274" cy="2748" r="5" fill="#416fa7"/><path d="M373 2748H496" fill="none" stroke="#b9c9dc" stroke-width="1.7" stroke-linejoin="round"/>
+<text x="288" y="2754" font-size="18" fill="#365f91" font-weight="650">2026-01</text>
+<g aria-label="Liger-Kernel">
+<text x="274" y="2783" font-size="19" fill="#1f2937" font-weight="500">Liger-Kernel</text>
+</g>
+</g>
+<g data-date="2026-09">
+<circle cx="24" cy="2817" r="5" fill="#416fa7"/><path d="M123 2817H496" fill="none" stroke="#b9c9dc" stroke-width="1.7" stroke-linejoin="round"/>
+<text x="38" y="2823" font-size="18" fill="#365f91" font-weight="650">2026-09</text>
+<g aria-label="AMDKernelVault">
+<text x="24" y="2852" font-size="19" fill="#1f2937" font-weight="500">AMDKernelVault</text>
+</g>
+</g>
+<path d="M4 7a12 5 0 1 0 24 0a12 5 0 1 0-24 0v18a12 5 0 0 0 24 0V7 M4 16a12 5 0 0 0 24 0" transform="translate(18 2517) scale(.8)" fill="none" stroke="#486887" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="56" y="2538" font-size="21" fill="#1b314b" font-weight="650">数据资产</text>
+</g>
+<g aria-label="评测基准">
+<rect x="0" y="2876" width="520" height="52" fill="#f3f6fa"/><path d="M0 2876H520" stroke="#ccd6e2" stroke-width="1.5"/>
+<g data-date="2024-06">
+<circle cx="24" cy="2956" r="5" fill="#416fa7"/><path d="M123 2956H246m-6 -5 6 5-6 5" fill="none" stroke="#b9c9dc" stroke-width="1.7" stroke-linejoin="round"/>
+<text x="38" y="2962" font-size="18" fill="#365f91" font-weight="650">2024-06</text>
+<g aria-label="ParEval">
+<text x="24" y="2991" font-size="19" fill="#1f2937" font-weight="500">ParEval</text>
+</g>
+</g>
+<g data-date="2025-02">
+<circle cx="274" cy="2956" r="5" fill="#416fa7"/><path d="M373 2956H496" fill="none" stroke="#b9c9dc" stroke-width="1.7" stroke-linejoin="round"/>
+<text x="288" y="2962" font-size="18" fill="#365f91" font-weight="650">2025-02</text>
+<g aria-label="KernelBench">
+<text x="274" y="2991" font-size="19" fill="#1f2937" font-weight="500">KernelBench</text>
+</g>
+<g aria-label="TritonBench">
+<text x="274" y="3017" font-size="19" fill="#1f2937" font-weight="500">TritonBench</text>
+</g>
+<g aria-label="EquiBench">
+<text x="274" y="3043" font-size="19" fill="#1f2937" font-weight="500">EquiBench</text>
+</g>
+</g>
+<g data-date="2025-04">
+<circle cx="24" cy="3077" r="5" fill="#416fa7"/><path d="M123 3077H246m-6 -5 6 5-6 5" fill="none" stroke="#b9c9dc" stroke-width="1.7" stroke-linejoin="round"/>
+<text x="38" y="3083" font-size="18" fill="#365f91" font-weight="650">2025-04</text>
+<g aria-label="ComputeEval">
+<text x="24" y="3112" font-size="19" fill="#1f2937" font-weight="500">ComputeEval</text>
+</g>
+</g>
+<g data-date="2025-06">
+<circle cx="274" cy="3077" r="5" fill="#416fa7"/><path d="M373 3077H496" fill="none" stroke="#b9c9dc" stroke-width="1.7" stroke-linejoin="round"/>
+<text x="288" y="3083" font-size="18" fill="#365f91" font-weight="650">2025-06</text>
+<g aria-label="HeCBench">
+<text x="274" y="3112" font-size="19" fill="#1f2937" font-weight="500">HeCBench</text>
+</g>
+</g>
+<g data-date="2025-07">
+<circle cx="24" cy="3146" r="5" fill="#416fa7"/><path d="M123 3146H246m-6 -5 6 5-6 5" fill="none" stroke="#b9c9dc" stroke-width="1.7" stroke-linejoin="round"/>
+<text x="38" y="3152" font-size="18" fill="#365f91" font-weight="650">2025-07</text>
+<g aria-label="MultiKernelBench">
+<text x="24" y="3181" font-size="19" fill="#1f2937" font-weight="500">MultiKernelBench</text>
+</g>
+<g aria-label="NPUEval">
+<text x="24" y="3207" font-size="19" fill="#1f2937" font-weight="500">NPUEval</text>
+</g>
+</g>
+<g data-date="2025-11">
+<circle cx="274" cy="3146" r="5" fill="#416fa7"/><path d="M373 3146H496" fill="none" stroke="#b9c9dc" stroke-width="1.7" stroke-linejoin="round"/>
+<text x="288" y="3152" font-size="18" fill="#365f91" font-weight="650">2025-11</text>
+<g aria-label="BackendBench">
+<text x="274" y="3181" font-size="19" fill="#1f2937" font-weight="500">BackendBench</text>
+</g>
+</g>
+<g data-date="2025-12">
+<circle cx="24" cy="3241" r="5" fill="#416fa7"/><path d="M123 3241H246m-6 -5 6 5-6 5" fill="none" stroke="#b9c9dc" stroke-width="1.7" stroke-linejoin="round"/>
+<text x="38" y="3247" font-size="18" fill="#365f91" font-weight="650">2025-12</text>
+<g aria-label="GPUFLOPBench">
+<text x="24" y="3276" font-size="19" fill="#1f2937" font-weight="500">GPUFLOPBench</text>
+</g>
+</g>
+<g data-date="2026-01">
+<circle cx="274" cy="3241" r="5" fill="#416fa7"/><path d="M373 3241H496" fill="none" stroke="#b9c9dc" stroke-width="1.7" stroke-linejoin="round"/>
+<text x="288" y="3247" font-size="18" fill="#365f91" font-weight="650">2026-01</text>
+<g aria-label="FlashInfer-Bench">
+<text x="274" y="3276" font-size="19" fill="#1f2937" font-weight="500">FlashInfer-Bench</text>
+</g>
+</g>
+<g data-date="2026-02">
+<circle cx="24" cy="3310" r="5" fill="#416fa7"/><path d="M123 3310H246m-6 -5 6 5-6 5" fill="none" stroke="#b9c9dc" stroke-width="1.7" stroke-linejoin="round"/>
+<text x="38" y="3316" font-size="18" fill="#365f91" font-weight="650">2026-02</text>
+<g aria-label="RooflineBench">
+<text x="24" y="3345" font-size="19" fill="#1f2937" font-weight="500">RooflineBench</text>
+</g>
+<g aria-label="ISO-Bench">
+<text x="24" y="3371" font-size="19" fill="#1f2937" font-weight="500">ISO-Bench</text>
+</g>
+</g>
+<g data-date="2026-03">
+<circle cx="274" cy="3310" r="5" fill="#416fa7"/><path d="M373 3310H496" fill="none" stroke="#b9c9dc" stroke-width="1.7" stroke-linejoin="round"/>
+<text x="288" y="3316" font-size="18" fill="#365f91" font-weight="650">2026-03</text>
+<g aria-label="CUDABench">
+<text x="274" y="3345" font-size="19" fill="#1f2937" font-weight="500">CUDABench</text>
+</g>
+<g aria-label="SOL-ExecBench">
+<text x="274" y="3371" font-size="19" fill="#1f2937" font-weight="500">SOL-ExecBench</text>
+</g>
+<g aria-label="KernelCraft">
+<text x="274" y="3397" font-size="19" fill="#1f2937" font-weight="500">KernelCraft</text>
+</g>
+</g>
+<g data-date="2026-05">
+<circle cx="24" cy="3431" r="5" fill="#416fa7"/><path d="M123 3431H246m-6 -5 6 5-6 5" fill="none" stroke="#b9c9dc" stroke-width="1.7" stroke-linejoin="round"/>
+<text x="38" y="3437" font-size="18" fill="#365f91" font-weight="650">2026-05</text>
+<g aria-label="FastKernels">
+<text x="24" y="3466" font-size="19" fill="#1f2937" font-weight="500">FastKernels</text>
+</g>
+<g aria-label="KernelBenchX">
+<text x="24" y="3492" font-size="19" fill="#1f2937" font-weight="500">KernelBenchX</text>
+</g>
+</g>
+<g data-date="2026-06">
+<circle cx="274" cy="3431" r="5" fill="#416fa7"/><path d="M373 3431H496" fill="none" stroke="#b9c9dc" stroke-width="1.7" stroke-linejoin="round"/>
+<text x="288" y="3437" font-size="18" fill="#365f91" font-weight="650">2026-06</text>
+<g aria-label="KernelBench-Verified">
+<text x="274" y="3466" font-size="19" fill="#1f2937" font-weight="500">KernelBench-Verified</text>
+</g>
+</g>
+<g data-date="2026-07">
+<circle cx="24" cy="3526" r="5" fill="#416fa7"/><path d="M123 3526H246m-6 -5 6 5-6 5" fill="none" stroke="#b9c9dc" stroke-width="1.7" stroke-linejoin="round"/>
+<text x="38" y="3532" font-size="18" fill="#365f91" font-weight="650">2026-07</text>
+<g aria-label="InferenceBench">
+<text x="24" y="3561" font-size="19" fill="#1f2937" font-weight="500">InferenceBench</text>
+</g>
+<g aria-label="KernelGenBench">
+<text x="24" y="3587" font-size="19" fill="#1f2937" font-weight="500">KernelGenBench</text>
+</g>
+</g>
+<g data-date="2026-08">
+<circle cx="274" cy="3526" r="5" fill="#416fa7"/><path d="M373 3526H496" fill="none" stroke="#b9c9dc" stroke-width="1.7" stroke-linejoin="round"/>
+<text x="288" y="3532" font-size="18" fill="#365f91" font-weight="650">2026-08</text>
+<g aria-label="PTXBench">
+<text x="274" y="3561" font-size="19" fill="#1f2937" font-weight="500">PTXBench</text>
+</g>
+<g aria-label="Contract-Grade Verifier">
+<text x="274" y="3587" font-size="19" fill="#1f2937" font-weight="500">Contract-Grade Verifier</text>
+</g>
+</g>
+<g data-date="2026-09">
+<circle cx="24" cy="3621" r="5" fill="#416fa7"/><path d="M123 3621H496" fill="none" stroke="#b9c9dc" stroke-width="1.7" stroke-linejoin="round"/>
+<text x="38" y="3627" font-size="18" fill="#365f91" font-weight="650">2026-09</text>
+<g aria-label="SWE-Serve">
+<text x="24" y="3656" font-size="19" fill="#1f2937" font-weight="500">SWE-Serve</text>
+</g>
+<g aria-label="SiliconBench">
+<text x="24" y="3682" font-size="19" fill="#1f2937" font-weight="500">SiliconBench</text>
+</g>
+</g>
+<g data-date="2026-10">
+<circle cx="24" cy="3716" r="5" fill="#416fa7"/><path d="M123 3716H496" fill="none" stroke="#b9c9dc" stroke-width="1.7" stroke-linejoin="round"/>
+<text x="38" y="3722" font-size="18" fill="#365f91" font-weight="650">2026-10</text>
+<g aria-label="RSI-Inference Bench">
+<text x="24" y="3751" font-size="19" fill="#1f2937" font-weight="500">RSI-Inference Bench</text>
+</g>
+<g aria-label="MetaKernelBench">
+<text x="274" y="3751" font-size="19" fill="#1f2937" font-weight="500">MetaKernelBench</text>
+</g>
+<g aria-label="HPCAgent-Bench">
+<text x="24" y="3777" font-size="19" fill="#1f2937" font-weight="500">HPCAgent-Bench</text>
+</g>
+<g aria-label="D2K-Bench">
+<text x="274" y="3777" font-size="19" fill="#1f2937" font-weight="500">D2K-Bench</text>
+</g>
+<g aria-label="AscendArena">
+<text x="24" y="3803" font-size="19" fill="#1f2937" font-weight="500">AscendArena</text>
+</g>
+<g aria-label="LMSysDojo">
+<text x="274" y="3803" font-size="19" fill="#1f2937" font-weight="500">LMSysDojo</text>
+</g>
+</g>
+<g data-date="2026-11">
+<circle cx="24" cy="3837" r="5" fill="#416fa7"/><path d="M123 3837H496" fill="none" stroke="#b9c9dc" stroke-width="1.7" stroke-linejoin="round"/>
+<text x="38" y="3843" font-size="18" fill="#365f91" font-weight="650">2026-11</text>
+<g aria-label="Infrathon">
+<text x="24" y="3872" font-size="19" fill="#1f2937" font-weight="500">Infrathon</text>
+</g>
+<g aria-label="AscendGYM">
+<text x="274" y="3872" font-size="19" fill="#1f2937" font-weight="500">AscendGYM</text>
+</g>
+<g aria-label="PallasBench">
+<text x="24" y="3898" font-size="19" fill="#1f2937" font-weight="500">PallasBench</text>
+</g>
+<g aria-label="The Price of Control">
+<text x="274" y="3898" font-size="19" fill="#1f2937" font-weight="500">The Price of Control</text>
+</g>
+<g aria-label="CANN Bench 2">
+<text x="24" y="3924" font-size="19" fill="#1f2937" font-weight="500">CANN Bench 2</text>
+</g>
+</g>
+<g data-date="2026-12">
+<circle cx="24" cy="3958" r="5" fill="#416fa7"/><path d="M123 3958H496" fill="none" stroke="#b9c9dc" stroke-width="1.7" stroke-linejoin="round"/>
+<text x="38" y="3964" font-size="18" fill="#365f91" font-weight="650">2026-12</text>
+<g aria-label="KACoBench">
+<text x="24" y="3993" font-size="19" fill="#1f2937" font-weight="500">KACoBench</text>
+</g>
+<g aria-label="Beyond Speedups">
+<text x="274" y="3993" font-size="19" fill="#1f2937" font-weight="500">Beyond Speedups</text>
+</g>
+<g aria-label="Dragstrip">
+<text x="24" y="4019" font-size="19" fill="#1f2937" font-weight="500">Dragstrip</text>
+</g>
+<g aria-label="SWE-KERNEL-BENCH">
+<text x="274" y="4019" font-size="19" fill="#1f2937" font-weight="500">SWE-KERNEL-BENCH</text>
+</g>
+<g aria-label="VitaKernels">
+<text x="24" y="4045" font-size="19" fill="#1f2937" font-weight="500">VitaKernels</text>
+</g>
+<g aria-label="KernelRank">
+<text x="274" y="4045" font-size="19" fill="#1f2937" font-weight="500">KernelRank</text>
+</g>
+</g>
+<path d="M5 26a14 14 0 1 1 22 0H5z M16 19l7-8 M16 8v2 M7 17h2 M23 17h2 M8.5 10.5l1.5 1.5 M14 19a2 2 0 1 0 4 0a2 2 0 1 0-4 0" transform="translate(18 2889) scale(.8)" fill="none" stroke="#486887" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="56" y="2910" font-size="21" fill="#1b314b" font-weight="650">评测基准</text>
+</g>
+<g aria-label="集成系统">
+<rect x="0" y="4069" width="520" height="52" fill="#f3f6fa"/><path d="M0 4069H520" stroke="#ccd6e2" stroke-width="1.5"/>
+<g data-date="2025-11">
+<circle cx="24" cy="4149" r="5" fill="#416fa7"/><path d="M123 4149H246m-6 -5 6 5-6 5" fill="none" stroke="#b9c9dc" stroke-width="1.7" stroke-linejoin="round"/>
+<text x="38" y="4155" font-size="18" fill="#365f91" font-weight="650">2025-11</text>
+<g aria-label="KForge">
+<text x="24" y="4184" font-size="19" fill="#1f2937" font-weight="500">KForge</text>
+</g>
+<g aria-label="KernelEvolve">
+<text x="24" y="4210" font-size="19" fill="#1f2937" font-weight="500">KernelEvolve</text>
+</g>
+<g aria-label="KernelFalcon">
+<text x="24" y="4236" font-size="19" fill="#1f2937" font-weight="500">KernelFalcon</text>
+</g>
+</g>
+<g data-date="2026-03">
+<circle cx="274" cy="4149" r="5" fill="#416fa7"/><path d="M373 4149H496" fill="none" stroke="#b9c9dc" stroke-width="1.7" stroke-linejoin="round"/>
+<text x="288" y="4155" font-size="18" fill="#365f91" font-weight="650">2026-03</text>
+<g aria-label="KernelMem">
+<text x="274" y="4184" font-size="19" fill="#1f2937" font-weight="500">KernelMem</text>
+</g>
+<g aria-label="AKO4ALL">
+<text x="274" y="4210" font-size="19" fill="#1f2937" font-weight="500">AKO4ALL</text>
+</g>
+<g aria-label="KernelOwl">
+<text x="274" y="4236" font-size="19" fill="#1f2937" font-weight="500">KernelOwl</text>
+</g>
+</g>
+<g data-date="2026-08">
+<circle cx="24" cy="4270" r="5" fill="#416fa7"/><path d="M123 4270H246m-6 -5 6 5-6 5" fill="none" stroke="#b9c9dc" stroke-width="1.7" stroke-linejoin="round"/>
+<text x="38" y="4276" font-size="18" fill="#365f91" font-weight="650">2026-08</text>
+<g aria-label="AMMO">
+<text x="24" y="4305" font-size="19" fill="#1f2937" font-weight="500">AMMO</text>
+</g>
+</g>
+<g data-date="2026-10">
+<circle cx="274" cy="4270" r="5" fill="#416fa7"/><path d="M373 4270H496" fill="none" stroke="#b9c9dc" stroke-width="1.7" stroke-linejoin="round"/>
+<text x="288" y="4276" font-size="18" fill="#365f91" font-weight="650">2026-10</text>
+<g aria-label="Auto-KForge">
+<text x="274" y="4305" font-size="19" fill="#1f2937" font-weight="500">Auto-KForge</text>
+</g>
+</g>
+<g data-date="2026-12">
+<circle cx="24" cy="4339" r="5" fill="#416fa7"/><path d="M123 4339H496" fill="none" stroke="#b9c9dc" stroke-width="1.7" stroke-linejoin="round"/>
+<text x="38" y="4345" font-size="18" fill="#365f91" font-weight="650">2026-12</text>
+<g aria-label="KCert">
+<text x="24" y="4374" font-size="19" fill="#1f2937" font-weight="500">KCert</text>
+</g>
+<g aria-label="ACEMD Engine">
+<text x="274" y="4374" font-size="19" fill="#1f2937" font-weight="500">ACEMD Engine</text>
+</g>
+<g aria-label="RedRSI-Serve">
+<text x="24" y="4400" font-size="19" fill="#1f2937" font-weight="500">RedRSI-Serve</text>
+</g>
+<g aria-label="Assay">
+<text x="274" y="4400" font-size="19" fill="#1f2937" font-weight="500">Assay</text>
+</g>
+<g aria-label="AutoKernel (TPU)">
+<text x="24" y="4426" font-size="19" fill="#1f2937" font-weight="500">AutoKernel (TPU)</text>
+</g>
+<g aria-label="KDA">
+<text x="274" y="4426" font-size="19" fill="#1f2937" font-weight="500">KDA</text>
+</g>
+</g>
+<path d="M6 6h20v20H6z M11 11h10v10H11z M11 2v4m5 0V2m5 0v4 M11 26v4m5 0v-4m5 0v4 M2 11h4m0 5H2m0 5h4 M26 11h4m0 5h-4m0 5h4" transform="translate(18 4082) scale(.8)" fill="none" stroke="#486887" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="56" y="4103" font-size="21" fill="#1b314b" font-weight="650">集成系统</text>
+</g>
+<g aria-label="其他研究">
+<rect x="0" y="4450" width="520" height="52" fill="#f3f6fa"/><path d="M0 4450H520" stroke="#ccd6e2" stroke-width="1.5"/>
+<g data-date="2023-09">
+<circle cx="24" cy="4530" r="5" fill="#416fa7"/><path d="M123 4530H246m-6 -5 6 5-6 5" fill="none" stroke="#b9c9dc" stroke-width="1.7" stroke-linejoin="round"/>
+<text x="38" y="4536" font-size="18" fill="#365f91" font-weight="650">2023-09</text>
+<g aria-label="Comparing Llama-2 and GPT-3 LLMs for HPC kernels generation">
+<text x="24" y="4565" font-size="19" fill="#1f2937" font-weight="500">Comparing Llama-2 and</text>
+<text x="24" y="4589" font-size="19" fill="#1f2937" font-weight="500">GPT-3 LLMs for HPC</text>
+<text x="24" y="4613" font-size="19" fill="#1f2937" font-weight="500">kernels generation</text>
+</g>
+</g>
+<g data-date="2025-02">
+<circle cx="274" cy="4530" r="5" fill="#416fa7"/><path d="M373 4530H496" fill="none" stroke="#b9c9dc" stroke-width="1.7" stroke-linejoin="round"/>
+<text x="288" y="4536" font-size="18" fill="#365f91" font-weight="650">2025-02</text>
+<g aria-label="Adaptive Self-improvement LLM Agentic System for ML Library Development">
+<text x="274" y="4565" font-size="19" fill="#1f2937" font-weight="500">Adaptive</text>
+<text x="274" y="4589" font-size="19" fill="#1f2937" font-weight="500">Self-improvement LLM</text>
+<text x="274" y="4613" font-size="19" fill="#1f2937" font-weight="500">Agentic System for ML</text>
+<text x="274" y="4637" font-size="19" fill="#1f2937" font-weight="500">Library Development</text>
+</g>
+</g>
+<path d="M6 3h14l6 6v20H6z M19 3v7h7 M11 16h10 M11 22h8" transform="translate(18 4463) scale(.8)" fill="none" stroke="#486887" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="56" y="4484" font-size="21" fill="#1b314b" font-weight="650">其他研究</text>
+</g>
+<rect x=".75" y=".75" width="518.5" height="4659.5" fill="none" stroke="#ccd6e2" stroke-width="1.5"/>
+</g></svg>

@@ -1,6 +1,6 @@
 # LLM-driven Kernel Engineering Landscape Maintainer
 
-This toolkit builds the **LLM Kernel Agent** swimlanes and Mermaid diagrams for both READMEs.
+This toolkit builds the three **LLM Kernel Agent** swimlane diagrams for both READMEs.
 
 ```text
 data/entries.yaml       ─┐
@@ -26,7 +26,7 @@ Edit the YAML files and regenerate the diagrams with `make all`.
 │   ├── validate_entries.py
 │   ├── render_mermaid.py     # YAML → .mmd
 │   ├── render_swimlanes.py   # YAML → desktop and mobile SVGs
-│   ├── sync_readme.py        # picture and Mermaid blocks → README markers
+│   ├── sync_readme.py        # swimlane pictures → README markers
 │   ├── mermaid_lib.py
 │   ├── render_landscape.py   # optional SVG export
 │   ├── render_pptx.py
@@ -49,7 +49,7 @@ CI runs at repo root: `.github/workflows/render-landscape.yml` (validates + sync
 
 The build writes English and Chinese diagrams to `figures/` and updates both READMEs. Commit the generated `landscape_swimlanes*.svg` files together with any data changes.
 
-Generated Mermaid files:
+The original Mermaid exports remain available separately in `figures/`.
 
 ```text
 figures/landscape_timeline_report.en.mmd
@@ -75,7 +75,7 @@ Locale strings: `data/readme_locale.yaml`. Timeline titles: `data/mermaid_config
 |:--------|:-------|
 | `make validate` | Check entries + timeline references |
 | `make mermaid` | Regenerate `.mmd` only |
-| `make swimlanes` | Regenerate the four swimlane SVGs |
+| `make swimlanes` | Regenerate all three swimlane views for both languages and screen sizes |
 | `make sync-readme` | Rebuild the diagrams and update both READMEs |
 | `make all` | Validate, translate the README and sync all diagrams |
 | `make svg` | Optional legacy SVG landscape |
@@ -124,16 +124,15 @@ make all
 
 ## Map views
 
-The swimlanes count each categorized entry with `show_in_full: true` once, using the full timeline's dates. Entries before 2025 are grouped by year and later entries by half-year. Free-form external labels appear only in the timelines.
-
-The full-size map shows up to two examples per period and category. Selection favors curated milestones, then `show_in_report` entries and lower `display_priority` values. The compact map shows counts only. Select it to open the full-size map.
+Each horizontal lane represents one research area. Read the monthly groups from left to right, continuing on the next line. Both timelines keep free-form labels in the **Other studies** lane. The category map lists the projects and their technical descriptions alphabetically within each area.
 
 | View | Source | README location |
 |:-----|:-------|:----------------|
-| **Swimlanes** | `entries.yaml`, `timeline_dates.yaml`, `timeline.yaml`, `categories.yaml` | Main landscape section |
-| **Report timeline** | `timeline.yaml` | `<details>` collapsible |
-| **Full timeline** | `entries.yaml` + `timeline_dates.yaml` | `<details>` collapsible |
-| **Category map** | `entries.yaml` × categories | `<details>` collapsible |
+| **Selected milestones** | `timeline.yaml` and categories from `entries.yaml` | Open by default |
+| **Full timeline** | `entries.yaml` with `show_in_full: true`, plus dates and external studies from `timeline_dates.yaml` | Collapsible |
+| **Category map** | `entries.yaml` with `show_in_full: true` and `categories.yaml` | Collapsible |
+
+The compact SVGs use fewer columns and retain all entries. Select any diagram to open the full-size file.
 
 ## Optional candidate fetching
 
