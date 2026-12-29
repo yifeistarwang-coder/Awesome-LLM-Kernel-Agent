@@ -231,15 +231,10 @@ def patch_english_landscape(content: str, en_loc: dict) -> str:
     return content
 
 
-def build_chinese_landscape_block(en_readme: str, zh: dict) -> str:
+def build_chinese_landscape_block(en_readme: str, en: dict, zh: dict) -> str:
     block = extract_section(en_readme, "## 🗺 Landscape Map", "---\n\n## 📚 Research Papers")
     block = block.replace("## 🗺 Landscape Map", f"## 🗺 {zh['landscape_title']}")
-    block = re.sub(
-        r"GitHub \*\*natively renders Mermaid\*\*[^\n]+sync to README\*\*\.",
-        zh["landscape_intro"],
-        block,
-        count=1,
-    )
+    block = block.replace(en["landscape_intro"], zh["landscape_intro"])
     block = block.replace(
         "# validate + render + sync README",
         f"# {zh['landscape_cmd_comment']}",
@@ -281,7 +276,7 @@ def main() -> int:
 
     papers_block = translate_papers_block(en_readme, zh)
     nav = zh["nav"]
-    landscape_block = build_chinese_landscape_block(en_readme, zh)
+    landscape_block = build_chinese_landscape_block(en_readme, en_loc, zh)
 
     badges = extract_section(en_readme, "[![Awesome]", "\n\n").strip()
     badges = badges.replace("#-research-papers", f"#-{zh['papers_title']}")

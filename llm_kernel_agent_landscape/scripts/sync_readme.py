@@ -1,11 +1,12 @@
 #!/usr/bin/env python3
-"""Inject generated Mermaid blocks into README.md and README.zh-CN.md.
+"""Inject the swimlane map and Mermaid blocks into README.md and README.zh-CN.md.
 
 Usage:
     python scripts/sync_readme.py
 """
 from __future__ import annotations
 
+from html import escape
 from pathlib import Path
 import sys
 
@@ -16,6 +17,19 @@ DATA = ROOT / "data"
 sys.path.insert(0, str(ROOT / "scripts"))
 
 from mermaid_lib import load_landscape_data  # noqa: E402
+
+
+def swimlane_picture(locale: str, strings: dict) -> str:
+    base = f"{ROOT.name}/figures/landscape_swimlanes"
+    full = f"{base}.{locale}.svg"
+    return f"""<a href="{full}">
+  <picture>
+    <source media="(max-width: 640px)" srcset="{base}_compact.{locale}.svg">
+    <img src="{full}" alt="{escape(strings['swimlane_alt'])}" width="100%">
+  </picture>
+</a>
+
+{strings['swimlane_caption']} [{strings['swimlane_link']}]({full})"""
 
 
 def wrap_mermaid(content: str) -> str:
@@ -63,6 +77,7 @@ def main() -> int:
     data = load_landscape_data()
     cfg = data["config"]
     markers = cfg["markers"]
+    locales = yaml.safe_load((DATA / "readme_locale.yaml").read_text(encoding="utf-8"))
 
     for key, file_cfg in cfg["readme_files"].items():
         readme_path = (ROOT / file_cfg["path"]).resolve()
@@ -71,6 +86,10 @@ def main() -> int:
             print(f"Skip missing {readme_path}")
             continue
         text = readme_path.read_text(encoding="utf-8")
+        text = replace_between(
+            text, markers["swimlanes"]["begin"], markers["swimlanes"]["end"],
+            swimlane_picture(locale, locales[locale]),
+        )
         text = sync_mermaid_blocks(text, locale, markers)
         readme_path.write_text(text, encoding="utf-8")
         print(f"Updated {readme_path} ({key})")

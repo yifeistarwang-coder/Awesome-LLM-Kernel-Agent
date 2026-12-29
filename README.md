@@ -62,6 +62,19 @@ GPU kernel programming (CUDA, Triton, HIP, etc.) requires deep expertise in para
 
 ## 🗺 Landscape Map
 
+<!-- LANDSCAPE-SWIMLANES:BEGIN -->
+
+<a href="llm_kernel_agent_landscape/figures/landscape_swimlanes.en.svg">
+  <picture>
+    <source media="(max-width: 640px)" srcset="llm_kernel_agent_landscape/figures/landscape_swimlanes_compact.en.svg">
+    <img src="llm_kernel_agent_landscape/figures/landscape_swimlanes.en.svg" alt="Kernel agent research by period across models, agents, datasets, benchmarks and systems" width="100%">
+  </picture>
+</a>
+
+Each circle shows the number of entries for that period. [View full size with examples](llm_kernel_agent_landscape/figures/landscape_swimlanes.en.svg)
+
+<!-- LANDSCAPE-SWIMLANES:END -->
+
 <details>
 <summary><b>Selected milestones</b></summary>
 
@@ -493,7 +506,7 @@ flowchart TB
 <details>
 <summary><b>Map maintenance</b></summary>
 
-GitHub **natively renders Mermaid** in README files. The landscape is maintained in [`llm_kernel_agent_landscape/`](llm_kernel_agent_landscape/): **edit YAML → generate Mermaid → sync to README**.
+Edit the YAML files in [`llm_kernel_agent_landscape/`](llm_kernel_agent_landscape/) and run the command below to rebuild the swimlanes and Mermaid diagrams in both READMEs.
 
 ```bash
 cd llm_kernel_agent_landscape && make all   # validate + render + sync README

@@ -1,14 +1,14 @@
 # LLM-driven Kernel Engineering Landscape Maintainer
 
-Data-driven toolkit for maintaining the **LLM Kernel Agent** field map as **Mermaid diagrams** synced into the root README.
+This toolkit builds the **LLM Kernel Agent** swimlanes and Mermaid diagrams for both READMEs.
 
 ```text
 data/entries.yaml       ─┐
-data/timeline.yaml       ├── validate → render_mermaid → sync_readme → README.md
+data/timeline.yaml       ├── validate → render SVG + Mermaid → sync both READMEs
 data/timeline_dates.yaml ─┘
 ```
 
-YAML is the source of truth; Mermaid blocks in README are generated — do not edit them by hand.
+Edit the YAML files and regenerate the diagrams with `make all`.
 
 ## What is included
 
@@ -25,13 +25,14 @@ YAML is the source of truth; Mermaid blocks in README are generated — do not e
 ├── scripts/
 │   ├── validate_entries.py
 │   ├── render_mermaid.py     # YAML → .mmd
-│   ├── sync_readme.py        # .mmd → README markers
+│   ├── render_swimlanes.py   # YAML → desktop and mobile SVGs
+│   ├── sync_readme.py        # picture and Mermaid blocks → README markers
 │   ├── mermaid_lib.py
 │   ├── render_landscape.py   # optional SVG export
 │   ├── render_pptx.py
 │   ├── render_drawio.py
 │   └── fetch_candidates.py
-├── figures/                  # generated .mmd (+ optional SVG/PPT)
+├── figures/                  # generated SVGs and .mmd files
 └── docs/
 ```
 
@@ -46,7 +47,7 @@ make all
 
 CI runs at repo root: `.github/workflows/render-landscape.yml` (validates + syncs both READMEs on push).
 
-This validates data, writes locale-specific Mermaid to `figures/`, generates `README.zh-CN.md`, and updates both README files.
+The build writes English and Chinese diagrams to `figures/` and updates both READMEs. Commit the generated `landscape_swimlanes*.svg` files together with any data changes.
 
 Generated Mermaid files:
 
@@ -74,8 +75,9 @@ Locale strings: `data/readme_locale.yaml`. Timeline titles: `data/mermaid_config
 |:--------|:-------|
 | `make validate` | Check entries + timeline references |
 | `make mermaid` | Regenerate `.mmd` only |
-| `make sync-readme` | Mermaid + patch README.md and README.zh-CN.md |
-| `make all` | validate + mermaid + generate-readme-zh + sync-readme |
+| `make swimlanes` | Regenerate the four swimlane SVGs |
+| `make sync-readme` | Rebuild the diagrams and update both READMEs |
+| `make all` | Validate, translate the README and sync all diagrams |
 | `make svg` | Optional legacy SVG landscape |
 
 ## How to add a new paper
@@ -120,11 +122,16 @@ overrides:
 make all
 ```
 
-## Three views
+## Map views
+
+The swimlanes count each categorized entry with `show_in_full: true` once, using the full timeline's dates. Entries before 2025 are grouped by year and later entries by half-year. Free-form external labels appear only in the timelines.
+
+The full-size map shows up to two examples per period and category. Selection favors curated milestones, then `show_in_report` entries and lower `display_priority` values. The compact map shows counts only. Select it to open the full-size map.
 
 | View | Source | README location |
 |:-----|:-------|:----------------|
-| **Report timeline** | `timeline.yaml` | Main landscape section |
+| **Swimlanes** | `entries.yaml`, `timeline_dates.yaml`, `timeline.yaml`, `categories.yaml` | Main landscape section |
+| **Report timeline** | `timeline.yaml` | `<details>` collapsible |
 | **Full timeline** | `entries.yaml` + `timeline_dates.yaml` | `<details>` collapsible |
 | **Category map** | `entries.yaml` × categories | `<details>` collapsible |
 

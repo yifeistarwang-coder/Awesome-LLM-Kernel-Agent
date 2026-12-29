@@ -62,6 +62,19 @@ GPU 内核编程（CUDA、Triton、HIP 等）需要并行计算、内存层次�
 
 ## 🗺 全景图
 
+<!-- LANDSCAPE-SWIMLANES:BEGIN -->
+
+<a href="llm_kernel_agent_landscape/figures/landscape_swimlanes.zh.svg">
+  <picture>
+    <source media="(max-width: 640px)" srcset="llm_kernel_agent_landscape/figures/landscape_swimlanes_compact.zh.svg">
+    <img src="llm_kernel_agent_landscape/figures/landscape_swimlanes.zh.svg" alt="按时间展示模型与后训练、智能体工作流、数据资产、评测基准和集成系统五个方向的研究进展" width="100%">
+  </picture>
+</a>
+
+圆点中的数字表示该方向在对应时段的收录数。 [查看含代表项目的大图](llm_kernel_agent_landscape/figures/landscape_swimlanes.zh.svg)
+
+<!-- LANDSCAPE-SWIMLANES:END -->
+
 <details>
 <summary><b>精选时间线</b></summary>
 
@@ -493,7 +506,7 @@ flowchart TB
 <details>
 <summary><b>图谱维护</b></summary>
 
-GitHub 会在 README 中**原生渲染 Mermaid**。全景图由 [`llm_kernel_agent_landscape/`](llm_kernel_agent_landscape/) 维护：**改 YAML → 生成 Mermaid → 同步到 README**。
+修改 [`llm_kernel_agent_landscape/`](llm_kernel_agent_landscape/) 中的 YAML 文件后，运行以下命令即可更新中英文 README 的泳道图和 Mermaid 图。
 
 ```bash
 cd llm_kernel_agent_landscape && make all   # 校验 + 渲染 + 同步 README

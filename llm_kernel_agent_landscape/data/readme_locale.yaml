@@ -3,9 +3,12 @@
 
 en:
   lang_link: "[中文 README](README.zh-CN.md)"
+  swimlane_alt: "Kernel agent research by period across models, agents, datasets, benchmarks and systems"
+  swimlane_caption: "Each circle shows the number of entries for that period."
+  swimlane_link: "View full size with examples"
   landscape_intro: >-
-    GitHub **natively renders Mermaid** in README files. The landscape is maintained in
-    [`llm_kernel_agent_landscape/`](llm_kernel_agent_landscape/): **edit YAML → generate Mermaid → sync to README**.
+    Edit the YAML files in [`llm_kernel_agent_landscape/`](llm_kernel_agent_landscape/) and run the command
+    below to rebuild the swimlanes and Mermaid diagrams in both READMEs.
   landscape_cmd_comment: "validate + render + sync README"
   curated_timeline: "Selected milestones"
   full_timeline_summary: "<b>Full timeline (all curated entries + pending items)</b>"
@@ -60,8 +63,11 @@ zh:
     - "**覆盖平台**：CUDA、Triton、HIP、Metal、NPU、TPU"
     - "**主要方法**：Agent、RL、微调、RAG、Prompt Engineering"
   landscape_title: "全景图"
+  swimlane_alt: "按时间展示模型与后训练、智能体工作流、数据资产、评测基准和集成系统五个方向的研究进展"
+  swimlane_caption: "圆点中的数字表示该方向在对应时段的收录数。"
+  swimlane_link: "查看含代表项目的大图"
   landscape_intro: >-
-    GitHub 会在 README 中**原生渲染 Mermaid**。全景图由 [`llm_kernel_agent_landscape/`](llm_kernel_agent_landscape/) 维护：**改 YAML → 生成 Mermaid → 同步到 README**。
+    修改 [`llm_kernel_agent_landscape/`](llm_kernel_agent_landscape/) 中的 YAML 文件后，运行以下命令即可更新中英文 README 的泳道图和 Mermaid 图。
   landscape_cmd_comment: "校验 + 渲染 + 同步 README"
   curated_timeline: "精选时间线"
   map_maintenance: "图谱维护"

@@ -9,6 +9,9 @@ readme_files:
     locale: zh
 
 markers:
+  swimlanes:
+    begin: "<!-- LANDSCAPE-SWIMLANES:BEGIN -->"
+    end: "<!-- LANDSCAPE-SWIMLANES:END -->"
   report_timeline:
     begin: "<!-- LANDSCAPE-TIMELINE-REPORT:BEGIN -->"
     end: "<!-- LANDSCAPE-TIMELINE-REPORT:END -->"
